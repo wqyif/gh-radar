@@ -1,33 +1,33 @@
 window.RADAR = {
- "generated": "2026-12-23",
+ "generated": "2026-12-26",
  "buckets": [
   {
    "key": "d3",
    "title": "最近三天",
    "min_age": 0,
    "max_age": 3,
-   "count": 8
+   "count": 11
   },
   {
    "key": "w1",
    "title": "这周内",
    "min_age": 4,
    "max_age": 7,
-   "count": 12
+   "count": 11
   },
   {
    "key": "m1",
    "title": "这个月",
    "min_age": 8,
    "max_age": 30,
-   "count": 95
+   "count": 91
   },
   {
    "key": "m3",
    "title": "近三个月",
    "min_age": 31,
    "max_age": 90,
-   "count": 92
+   "count": 106
   }
  ],
  "themes": {
@@ -49,8 +49,8 @@ window.RADAR = {
    "theme_title": "学习教程",
    "bucket": "m3",
    "category": "run_now",
-   "total": 0.885,
-   "stars": 21305,
+   "total": 0.886,
+   "stars": 21698,
    "created_at": "2026-11-03",
    "language": "",
    "runnable": {
@@ -74,7 +74,7 @@ window.RADAR = {
    "bucket": "m1",
    "category": "run_now",
    "total": 0.876,
-   "stars": 4147,
+   "stars": 4183,
    "created_at": "2026-12-09",
    "language": "Python",
    "runnable": {
@@ -105,7 +105,7 @@ window.RADAR = {
    "bucket": "m1",
    "category": "run_now",
    "total": 0.859,
-   "stars": 2063,
+   "stars": 2078,
    "created_at": "2026-12-02",
    "language": "Python",
    "runnable": {
@@ -164,8 +164,8 @@ window.RADAR = {
    "theme_title": "可视化创意",
    "bucket": "m3",
    "category": "run_now",
-   "total": 0.805,
-   "stars": 13734,
+   "total": 0.806,
+   "stars": 14120,
    "created_at": "2026-10-30",
    "language": "JavaScript",
    "runnable": {
@@ -217,8 +217,8 @@ window.RADAR = {
    "theme_title": "开发工具",
    "bucket": "m1",
    "category": "run_now",
-   "total": 0.783,
-   "stars": 3357,
+   "total": 0.784,
+   "stars": 3411,
    "created_at": "2026-12-10",
    "language": "Python",
    "runnable": {
@@ -312,7 +312,7 @@ window.RADAR = {
    "bucket": "m3",
    "category": "run_now",
    "total": 0.766,
-   "stars": 7682,
+   "stars": 7785,
    "created_at": "2026-11-12",
    "language": "TypeScript",
    "runnable": {
@@ -335,8 +335,8 @@ window.RADAR = {
    "theme_title": "开发工具",
    "bucket": "m3",
    "category": "run_now",
-   "total": 0.753,
-   "stars": 19259,
+   "total": 0.754,
+   "stars": 19801,
    "created_at": "2026-11-07",
    "language": "JavaScript",
    "runnable": {
@@ -359,8 +359,8 @@ window.RADAR = {
    "theme_title": "开发工具",
    "bucket": "m1",
    "category": "save",
-   "total": 0.743,
-   "stars": 11406,
+   "total": 0.744,
+   "stars": 11871,
    "created_at": "2026-11-26",
    "language": "Python",
    "runnable": {
@@ -388,8 +388,8 @@ window.RADAR = {
    "theme_title": "开发工具",
    "bucket": "m3",
    "category": "run_now",
-   "total": 0.742,
-   "stars": 8218,
+   "total": 0.743,
+   "stars": 8563,
    "created_at": "2026-11-16",
    "language": "C++",
    "runnable": {
@@ -460,8 +460,8 @@ window.RADAR = {
    "theme_title": "模型与运行时",
    "bucket": "m1",
    "category": "run_now",
-   "total": 0.728,
-   "stars": 8426,
+   "total": 0.729,
+   "stars": 8698,
    "created_at": "2026-12-10",
    "language": "Python",
    "runnable": {
@@ -492,8 +492,8 @@ window.RADAR = {
    "theme_title": "AI 应用",
    "bucket": "m1",
    "category": "run_now",
-   "total": 0.725,
-   "stars": 7486,
+   "total": 0.728,
+   "stars": 8535,
    "created_at": "2026-12-14",
    "language": "JavaScript",
    "runnable": {
@@ -556,6 +556,30 @@ window.RADAR = {
    "picked": false
   },
   {
+   "repo": "Ray-lea/Argus",
+   "url": "https://github.com/Ray-lea/Argus",
+   "what": "用 Rust 和 GPUI 编写的 Windows 任务管理器，可替代系统自带的任务管理器，实时查看进程与资源占用。",
+   "why": "近期热度很高，但它是 Rust 桌面应用，与本地 AI 模型无关，也不涉及 Python。",
+   "theme": "tool",
+   "theme_title": "开发工具",
+   "bucket": "m3",
+   "category": "run_now",
+   "total": 0.718,
+   "stars": 37440,
+   "created_at": "2026-10-12",
+   "language": "Rust",
+   "runnable": {
+    "windows": true,
+    "gpu_required": false,
+    "vram_gb": null,
+    "install": "installer"
+   },
+   "concepts": [],
+   "assignment": "",
+   "hype": [],
+   "picked": false
+  },
+  {
    "repo": "QwinkleTee/fastsh",
    "url": "https://github.com/QwinkleTee/fastsh",
    "what": "Rust 写的 Windows 单文件命令行执行器，内置 59 个常用命令，兼做网页蒸馏和 MCP 服务器，给 AI 编码代理提速。",
@@ -564,9 +588,33 @@ window.RADAR = {
    "theme_title": "开发工具",
    "bucket": "m1",
    "category": "run_now",
-   "total": 0.714,
-   "stars": 2795,
+   "total": 0.715,
+   "stars": 2886,
    "created_at": "2026-12-06",
+   "language": "Rust",
+   "runnable": {
+    "windows": true,
+    "gpu_required": false,
+    "vram_gb": null,
+    "install": "installer"
+   },
+   "concepts": [],
+   "assignment": "",
+   "hype": [],
+   "picked": false
+  },
+  {
+   "repo": "lymvista/DeskDive",
+   "url": "https://github.com/lymvista/DeskDive",
+   "what": "16MB Rust 桌面代理，毫秒级截屏与点击，可接 Ollama、DeepSeek 或 MCP 控制电脑。",
+   "why": "桌面操作 agent 正热，它体积小、支持 Windows 和本地 Ollama，适合尝鲜。",
+   "theme": "ai_app",
+   "theme_title": "AI 应用",
+   "bucket": "m1",
+   "category": "run_now",
+   "total": 0.709,
+   "stars": 6366,
+   "created_at": "2026-12-15",
    "language": "Rust",
    "runnable": {
     "windows": true,
@@ -597,30 +645,6 @@ window.RADAR = {
     "gpu_required": true,
     "vram_gb": null,
     "install": "source"
-   },
-   "concepts": [],
-   "assignment": "",
-   "hype": [],
-   "picked": false
-  },
-  {
-   "repo": "lymvista/DeskDive",
-   "url": "https://github.com/lymvista/DeskDive",
-   "what": "16MB Rust 桌面代理，毫秒级截屏与点击，可接 Ollama、DeepSeek 或 MCP 控制电脑。",
-   "why": "桌面操作 agent 正热，它体积小、支持 Windows 和本地 Ollama，适合尝鲜。",
-   "theme": "ai_app",
-   "theme_title": "AI 应用",
-   "bucket": "m1",
-   "category": "run_now",
-   "total": 0.705,
-   "stars": 5508,
-   "created_at": "2026-12-15",
-   "language": "Rust",
-   "runnable": {
-    "windows": true,
-    "gpu_required": false,
-    "vram_gb": null,
-    "install": "installer"
    },
    "concepts": [],
    "assignment": "",
@@ -660,8 +684,8 @@ window.RADAR = {
    "theme_title": "开发工具",
    "bucket": "m3",
    "category": "run_now",
-   "total": 0.698,
-   "stars": 26595,
+   "total": 0.699,
+   "stars": 27207,
    "created_at": "2026-10-29",
    "language": "Rust",
    "runnable": {
@@ -676,6 +700,59 @@ window.RADAR = {
     "创建约三周即获 1.1 万 star，与项目体量不匹配",
     "README 通篇对标 IDM 的营销话术（5× faster、free forever）"
    ],
+   "picked": false
+  },
+  {
+   "repo": "Sudhendra/pretrain-index",
+   "url": "https://github.com/Sudhendra/pretrain-index",
+   "what": "预训练技术知识库：360篇技术规格、1480条关系边、25家前沿实验室档案，带REST/MCP接口。",
+   "why": "近期更新频繁，MCP接口可直接接入本地Ollama，适合快速查预训练方法。",
+   "theme": "learn",
+   "theme_title": "学习教程",
+   "bucket": "w1",
+   "category": "save",
+   "total": 0.698,
+   "stars": 1809,
+   "created_at": "2026-12-19",
+   "language": "TypeScript",
+   "runnable": {
+    "windows": true,
+    "gpu_required": false,
+    "vram_gb": null,
+    "install": "source"
+   },
+   "concepts": [],
+   "assignment": "用本地Ollama模型通过MCP接口查询该知识库，整理三条预训练技巧并对比论文与代码差异。",
+   "hype": [],
+   "picked": true
+  },
+  {
+   "repo": "JuneYaooo/rea-video",
+   "url": "https://github.com/JuneYaooo/rea-video",
+   "what": "用 AI agent 逐镜头拆解视频，判断是实拍、AI 生成还是代码制作，并输出 VIDEO.md 复刻方案。",
+   "why": "短视频与 AI 生成视频爆发，逆向拆解镜头成为创作者和 agent 的新需求，star 已近万。",
+   "theme": "ai_app",
+   "theme_title": "AI 应用",
+   "bucket": "m3",
+   "category": "save",
+   "total": 0.691,
+   "stars": 21881,
+   "created_at": "2026-10-29",
+   "language": "Python",
+   "runnable": {
+    "windows": true,
+    "gpu_required": false,
+    "vram_gb": null,
+    "install": "pip"
+   },
+   "concepts": [
+    "命令行调用",
+    "JSON 解析",
+    "子进程",
+    "文件读写"
+   ],
+   "assignment": "用 Python 调用 ffmpeg 把一段短视频按镜头切分，并输出每个镜头的时长与首帧截图。",
+   "hype": [],
    "picked": false
   },
   {
@@ -703,31 +780,104 @@ window.RADAR = {
    "picked": false
   },
   {
-   "repo": "JuneYaooo/rea-video",
-   "url": "https://github.com/JuneYaooo/rea-video",
-   "what": "用 AI agent 逐镜头拆解视频，判断是实拍、AI 生成还是代码制作，并输出 VIDEO.md 复刻方案。",
-   "why": "短视频与 AI 生成视频爆发，逆向拆解镜头成为创作者和 agent 的新需求，star 已近万。",
-   "theme": "ai_app",
-   "theme_title": "AI 应用",
-   "bucket": "m3",
-   "category": "save",
-   "total": 0.69,
-   "stars": 21133,
-   "created_at": "2026-10-29",
+   "repo": "cihataykas/talktofit-3d-exercises",
+   "url": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "what": "680个3D健身动作库，用代码生成动作而非视频，含网页、iOS、Android播放器，可切换正确与错误姿势。",
+   "why": "纯前端Three.js渲染，无需GPU和模型，浏览器即可体验，适合快速上手演示。",
+   "theme": "visual",
+   "theme_title": "可视化创意",
+   "bucket": "d3",
+   "category": "run_now",
+   "total": 0.688,
+   "stars": 711,
+   "created_at": "2026-12-23",
    "language": "Python",
    "runnable": {
     "windows": true,
     "gpu_required": false,
     "vram_gb": null,
-    "install": "pip"
+    "install": "source"
+   },
+   "concepts": [],
+   "assignment": "",
+   "hype": [],
+   "picked": true
+  },
+  {
+   "repo": "HKUDS/Game-Anything",
+   "url": "https://github.com/HKUDS/Game-Anything",
+   "what": "把任意知识点用 AI 生成可交互浏览器小游戏，内置 GameHub 分享与游戏化学习示例。",
+   "why": "刚开源两天近三千星，主打 AI 生成游戏学知识，话题新且演示直观。",
+   "theme": "play",
+   "theme_title": "游戏与玩物",
+   "bucket": "m1",
+   "category": "save",
+   "total": 0.676,
+   "stars": 9446,
+   "created_at": "2026-12-06",
+   "language": "JavaScript",
+   "runnable": {
+    "windows": true,
+    "gpu_required": false,
+    "vram_gb": null,
+    "install": "source"
    },
    "concepts": [
-    "命令行调用",
-    "JSON 解析",
-    "子进程",
-    "文件读写"
+    "异步",
+    "类",
+    "字典"
    ],
-   "assignment": "用 Python 调用 ffmpeg 把一段短视频按镜头切分，并输出每个镜头的时长与首帧截图。",
+   "assignment": "用 ga init 生成一个讲解排序算法的小游戏，并改一条游戏规则观察效果。",
+   "hype": [
+    "创建仅一天即近三千星，更新日期与创建日期相邻，疑似集中推广"
+   ],
+   "picked": false
+  },
+  {
+   "repo": "BilibiliSponsorBlock/plugin",
+   "url": "https://github.com/BilibiliSponsorBlock/plugin",
+   "what": "移植自 SponsorBlock 的 B 站浏览器插件，自动跳过视频中的赞助广告、片头片尾等片段。",
+   "why": "近期更新活跃，685 星的小众实用工具，与本地 AI 无关但装完即用。",
+   "theme": "tool",
+   "theme_title": "开发工具",
+   "bucket": "m1",
+   "category": "run_now",
+   "total": 0.672,
+   "stars": 2077,
+   "created_at": "2026-12-05",
+   "language": "TypeScript",
+   "runnable": {
+    "windows": true,
+    "gpu_required": false,
+    "vram_gb": null,
+    "install": "installer"
+   },
+   "concepts": [],
+   "assignment": "",
+   "hype": [],
+   "picked": false
+  },
+  {
+   "repo": "sai2fast/zword",
+   "url": "https://github.com/sai2fast/zword",
+   "what": "面向 AI agent 的逆向工程引擎，用 Rust 编写，可把二进制文件反编译成带类型标注的 C 伪代码，并原生提供 MCP 服务。",
+   "why": "它把 Ghidra 需要几十分钟的全量反编译压缩到几十秒，还能直接接入本地 agent，适合在笔记本上体验。",
+   "theme": "tool",
+   "theme_title": "开发工具",
+   "bucket": "m1",
+   "category": "save",
+   "total": 0.672,
+   "stars": 6577,
+   "created_at": "2026-12-07",
+   "language": "Rust",
+   "runnable": {
+    "windows": true,
+    "gpu_required": false,
+    "vram_gb": null,
+    "install": "installer"
+   },
+   "concepts": [],
+   "assignment": "",
    "hype": [],
    "picked": false
   },
@@ -741,7 +891,7 @@ window.RADAR = {
    "bucket": "m3",
    "category": "save",
    "total": 0.672,
-   "stars": 38625,
+   "stars": 39479,
    "created_at": "2026-09-29",
    "language": "C#",
    "runnable": {
@@ -813,30 +963,6 @@ window.RADAR = {
    "picked": true
   },
   {
-   "repo": "BilibiliSponsorBlock/plugin",
-   "url": "https://github.com/BilibiliSponsorBlock/plugin",
-   "what": "移植自 SponsorBlock 的 B 站浏览器插件，自动跳过视频中的赞助广告、片头片尾等片段。",
-   "why": "近期更新活跃，685 星的小众实用工具，与本地 AI 无关但装完即用。",
-   "theme": "tool",
-   "theme_title": "开发工具",
-   "bucket": "m1",
-   "category": "run_now",
-   "total": 0.671,
-   "stars": 1988,
-   "created_at": "2026-12-05",
-   "language": "TypeScript",
-   "runnable": {
-    "windows": true,
-    "gpu_required": false,
-    "vram_gb": null,
-    "install": "installer"
-   },
-   "concepts": [],
-   "assignment": "",
-   "hype": [],
-   "picked": false
-  },
-  {
    "repo": "EL4CTEO/fast-anything",
    "url": "https://github.com/EL4CTEO/fast-anything",
    "what": "用 AI 编码代理定位 Python/Node/Ruby 等应用中最慢的少数函数，自动移植成 Rust 并回放真实调用验证等价后热替换。",
@@ -846,7 +972,7 @@ window.RADAR = {
    "bucket": "m3",
    "category": "save",
    "total": 0.67,
-   "stars": 8189,
+   "stars": 8294,
    "created_at": "2026-11-21",
    "language": "Rust",
    "runnable": {
@@ -877,8 +1003,8 @@ window.RADAR = {
    "theme_title": "AI 应用",
    "bucket": "m3",
    "category": "save",
-   "total": 0.668,
-   "stars": 14223,
+   "total": 0.669,
+   "stars": 14671,
    "created_at": "2026-11-17",
    "language": "Python",
    "runnable": {
@@ -898,18 +1024,18 @@ window.RADAR = {
    "picked": false
   },
   {
-   "repo": "sai2fast/zword",
-   "url": "https://github.com/sai2fast/zword",
-   "what": "面向 AI agent 的逆向工程引擎，用 Rust 编写，可把二进制文件反编译成带类型标注的 C 伪代码，并原生提供 MCP 服务。",
-   "why": "它把 Ghidra 需要几十分钟的全量反编译压缩到几十秒，还能直接接入本地 agent，适合在笔记本上体验。",
+   "repo": "LewisOrton/tailremote",
+   "url": "https://github.com/LewisOrton/tailremote",
+   "what": "0.5MB 原生远程桌面主机，通过 Tailscale 或局域网以 WebRTC 传输 HEVC 画面，支持 Windows 和 macOS。",
+   "why": "远程桌面工具普遍体积大、依赖云端；这个项目用极小的原生程序实现点对点低延迟串流。",
    "theme": "tool",
    "theme_title": "开发工具",
    "bucket": "m1",
-   "category": "save",
-   "total": 0.667,
-   "stars": 5395,
-   "created_at": "2026-12-07",
-   "language": "Rust",
+   "category": "skip",
+   "total": 0.665,
+   "stars": 16797,
+   "created_at": "2026-12-02",
+   "language": "C",
    "runnable": {
     "windows": true,
     "gpu_required": false,
@@ -918,7 +1044,11 @@ window.RADAR = {
    },
    "concepts": [],
    "assignment": "",
-   "hype": [],
+   "hype": [
+    "创建仅17天即获1.1万+ star，增长异常",
+    "README 通篇营销话术与自封的 #1 Benchmark",
+    "主推让 AI agent 自动安装，引导性较强"
+   ],
    "picked": false
   },
   {
@@ -931,7 +1061,7 @@ window.RADAR = {
    "bucket": "m1",
    "category": "save",
    "total": 0.662,
-   "stars": 4792,
+   "stars": 4828,
    "created_at": "2026-12-08",
    "language": "Python",
    "runnable": {
@@ -955,34 +1085,6 @@ window.RADAR = {
    "picked": false
   },
   {
-   "repo": "LewisOrton/tailremote",
-   "url": "https://github.com/LewisOrton/tailremote",
-   "what": "0.5MB 原生远程桌面主机，通过 Tailscale 或局域网以 WebRTC 传输 HEVC 画面，支持 Windows 和 macOS。",
-   "why": "远程桌面工具普遍体积大、依赖云端；这个项目用极小的原生程序实现点对点低延迟串流。",
-   "theme": "tool",
-   "theme_title": "开发工具",
-   "bucket": "m1",
-   "category": "skip",
-   "total": 0.66,
-   "stars": 13596,
-   "created_at": "2026-12-02",
-   "language": "C",
-   "runnable": {
-    "windows": true,
-    "gpu_required": false,
-    "vram_gb": null,
-    "install": "installer"
-   },
-   "concepts": [],
-   "assignment": "",
-   "hype": [
-    "创建仅17天即获1.1万+ star，增长异常",
-    "README 通篇营销话术与自封的 #1 Benchmark",
-    "主推让 AI agent 自动安装，引导性较强"
-   ],
-   "picked": false
-  },
-  {
    "repo": "Gathin23/cleanyourtv",
    "url": "https://github.com/Gathin23/cleanyourtv",
    "what": "通过 Wi-Fi 用 ADB 卸载 Android TV 和 Google TV 的预装臃肿应用，并换成仿 Apple TV 的干净启动器，支持一键恢复。",
@@ -992,7 +1094,7 @@ window.RADAR = {
    "bucket": "m3",
    "category": "save",
    "total": 0.66,
-   "stars": 66115,
+   "stars": 66676,
    "created_at": "2026-10-17",
    "language": "Python",
    "runnable": {
@@ -1042,36 +1144,6 @@ window.RADAR = {
    "picked": false
   },
   {
-   "repo": "HKUDS/Game-Anything",
-   "url": "https://github.com/HKUDS/Game-Anything",
-   "what": "把任意知识点用 AI 生成可交互浏览器小游戏，内置 GameHub 分享与游戏化学习示例。",
-   "why": "刚开源两天近三千星，主打 AI 生成游戏学知识，话题新且演示直观。",
-   "theme": "play",
-   "theme_title": "游戏与玩物",
-   "bucket": "m1",
-   "category": "save",
-   "total": 0.65,
-   "stars": 9056,
-   "created_at": "2026-12-06",
-   "language": "JavaScript",
-   "runnable": {
-    "windows": true,
-    "gpu_required": false,
-    "vram_gb": null,
-    "install": "source"
-   },
-   "concepts": [
-    "异步",
-    "类",
-    "字典"
-   ],
-   "assignment": "用 ga init 生成一个讲解排序算法的小游戏，并改一条游戏规则观察效果。",
-   "hype": [
-    "创建仅一天即近三千星，更新日期与创建日期相邻，疑似集中推广"
-   ],
-   "picked": false
-  },
-  {
    "repo": "deepseek-ai/chat-demo",
    "url": "https://github.com/deepseek-ai/chat-demo",
    "what": "DeepSeek 官方静态聊天前端，浏览器直连 API，支持多会话、分支、附件、语音与 Mermaid 渲染。",
@@ -1102,7 +1174,7 @@ window.RADAR = {
    "why": "近期更新到 v1.2.0，提供安装包和便携版，无需显卡，普通 Windows 笔记本即可运行。",
    "theme": "tool",
    "theme_title": "开发工具",
-   "bucket": "d3",
+   "bucket": "w1",
    "category": "run_now",
    "total": 0.648,
    "stars": 513,
@@ -1117,6 +1189,32 @@ window.RADAR = {
    "concepts": [],
    "assignment": "",
    "hype": [],
+   "picked": true
+  },
+  {
+   "repo": "fursonek/smooth",
+   "url": "https://github.com/fursonek/smooth",
+   "what": "用 Rust 写的 Windows 11 桌面外壳，替代任务栏、开始菜单和 Alt+Tab，带玻璃质感悬浮栏与可展开胶囊面板。",
+   "why": "刚发布 0.5 早期版，一天内涨到 3000 星，提供 --try 模式可先与原生任务栏并存试用。",
+   "theme": "tool",
+   "theme_title": "开发工具",
+   "bucket": "d3",
+   "category": "run_now",
+   "total": 0.638,
+   "stars": 3002,
+   "created_at": "2026-12-24",
+   "language": "Rust",
+   "runnable": {
+    "windows": true,
+    "gpu_required": false,
+    "vram_gb": null,
+    "install": "installer"
+   },
+   "concepts": [],
+   "assignment": "",
+   "hype": [
+    "创建次日即 3000 星，增长异常"
+   ],
    "picked": true
   },
   {
@@ -1144,6 +1242,33 @@ window.RADAR = {
    "picked": false
   },
   {
+   "repo": "wrong-nebula/forma",
+   "url": "https://github.com/wrong-nebula/forma",
+   "what": "纯 Rust 写的无头 3D 建模引擎，用声明式管道语言给 AI agent 生成和布尔运算实体模型，带 CLI 和 MCP 服务。",
+   "why": "体积仅 1.7MB、内存十几 MB，比无头 Blender 快几十倍，还能直接接 Ollama 当 agent 工具。",
+   "theme": "tool",
+   "theme_title": "开发工具",
+   "bucket": "m1",
+   "category": "save",
+   "total": 0.636,
+   "stars": 11456,
+   "created_at": "2026-12-02",
+   "language": "Rust",
+   "runnable": {
+    "windows": true,
+    "gpu_required": false,
+    "vram_gb": null,
+    "install": "source"
+   },
+   "concepts": [],
+   "assignment": "",
+   "hype": [
+    "创建两天即近 8000 star，增速异常",
+    "README 通篇对比营销话术与夸张倍数"
+   ],
+   "picked": false
+  },
+  {
    "repo": "DevedevT/FFmpeg-GUI-Editor-Windows",
    "url": "https://github.com/DevedevT/FFmpeg-GUI-Editor-Windows",
    "what": "Windows 上免安装的 FFmpeg 图形界面视频编辑器，支持无损裁剪、压缩、格式转换、字幕和批量处理。",
@@ -1164,6 +1289,35 @@ window.RADAR = {
    },
    "concepts": [],
    "assignment": "",
+   "hype": [],
+   "picked": false
+  },
+  {
+   "repo": "cayden970207/nb3-pixel-character-craft",
+   "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+   "what": "Nano Banana 3 的 Agent Skill：用 CC0 二骨 IK 白模和风格模板生成像素角色精灵表，含四足宠物参数化引擎。",
+   "why": "像素游戏美术生成正热，V3 新增四足宠物参数化白模与自动镜像拼表，1251 星说明社区关注。",
+   "theme": "visual",
+   "theme_title": "可视化创意",
+   "bucket": "m1",
+   "category": "save",
+   "total": 0.626,
+   "stars": 1785,
+   "created_at": "2026-12-13",
+   "language": "Python",
+   "runnable": {
+    "windows": true,
+    "gpu_required": false,
+    "vram_gb": null,
+    "install": "source"
+   },
+   "concepts": [
+    "命令行参数",
+    "图像处理",
+    "文件读写",
+    "JSON"
+   ],
+   "assignment": "用 build_quad_mannequins.py 的滑块参数生成一只自定义四足宠物白模，并写脚本统计输出帧数与尺寸。",
    "hype": [],
    "picked": false
   },
@@ -1189,35 +1343,6 @@ window.RADAR = {
    "concepts": [],
    "assignment": "",
    "hype": [],
-   "picked": true
-  },
-  {
-   "repo": "cayden970207/nb3-pixel-character-craft",
-   "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
-   "what": "Nano Banana 3 的 Agent Skill：用 CC0 二骨 IK 白模和风格模板生成像素角色精灵表，含四足宠物参数化引擎。",
-   "why": "像素游戏美术生成正热，V3 新增四足宠物参数化白模与自动镜像拼表，1251 星说明社区关注。",
-   "theme": "visual",
-   "theme_title": "可视化创意",
-   "bucket": "m1",
-   "category": "save",
-   "total": 0.621,
-   "stars": 1475,
-   "created_at": "2026-12-13",
-   "language": "Python",
-   "runnable": {
-    "windows": true,
-    "gpu_required": false,
-    "vram_gb": null,
-    "install": "source"
-   },
-   "concepts": [
-    "命令行参数",
-    "图像处理",
-    "文件读写",
-    "JSON"
-   ],
-   "assignment": "用 build_quad_mannequins.py 的滑块参数生成一只自定义四足宠物白模，并写脚本统计输出帧数与尺寸。",
-   "hype": [],
    "picked": false
   },
   {
@@ -1229,8 +1354,8 @@ window.RADAR = {
    "theme_title": "AI 应用",
    "bucket": "m1",
    "category": "save",
-   "total": 0.619,
-   "stars": 7820,
+   "total": 0.62,
+   "stars": 8106,
    "created_at": "2026-12-11",
    "language": "Python",
    "runnable": {
@@ -1252,18 +1377,18 @@ window.RADAR = {
    "picked": false
   },
   {
-   "repo": "Umbra9179/clipboard-history-manager-windows",
-   "url": "https://github.com/Umbra9179/clipboard-history-manager-windows",
-   "what": "Windows 剪贴板历史管理器，支持搜索、图片预览、标签、编辑和备份，基于 WinUI 的 C# 桌面应用。",
-   "why": "与 AI 无关，但作为日常效率工具能立刻改善复制粘贴体验，装完即用。",
+   "repo": "anomalyco/tear",
+   "url": "https://github.com/anomalyco/tear",
+   "what": "TypeScript 写的确定性模拟与基于模型的测试工具，用真实应用跑并发、状态和协议 bug，支持失败缩小与精确回放。",
+   "why": "最近一周刚更新，1968 星，主打给 coding agent 用的测试技能，正好赶上 agent 写测试的热潮。",
    "theme": "tool",
    "theme_title": "开发工具",
    "bucket": "m1",
-   "category": "run_now",
-   "total": 0.618,
-   "stars": 1796,
-   "created_at": "2026-11-23",
-   "language": "C#",
+   "category": "save",
+   "total": 0.619,
+   "stars": 2285,
+   "created_at": "2026-12-10",
+   "language": "TypeScript",
    "runnable": {
     "windows": true,
     "gpu_required": false,
@@ -1276,18 +1401,18 @@ window.RADAR = {
    "picked": false
   },
   {
-   "repo": "anomalyco/tear",
-   "url": "https://github.com/anomalyco/tear",
-   "what": "TypeScript 写的确定性模拟与基于模型的测试工具，用真实应用跑并发、状态和协议 bug，支持失败缩小与精确回放。",
-   "why": "最近一周刚更新，1968 星，主打给 coding agent 用的测试技能，正好赶上 agent 写测试的热潮。",
+   "repo": "Umbra9179/clipboard-history-manager-windows",
+   "url": "https://github.com/Umbra9179/clipboard-history-manager-windows",
+   "what": "Windows 剪贴板历史管理器，支持搜索、图片预览、标签、编辑和备份，基于 WinUI 的 C# 桌面应用。",
+   "why": "与 AI 无关，但作为日常效率工具能立刻改善复制粘贴体验，装完即用。",
    "theme": "tool",
    "theme_title": "开发工具",
-   "bucket": "m1",
-   "category": "save",
+   "bucket": "m3",
+   "category": "run_now",
    "total": 0.618,
-   "stars": 2212,
-   "created_at": "2026-12-10",
-   "language": "TypeScript",
+   "stars": 1796,
+   "created_at": "2026-11-23",
+   "language": "C#",
    "runnable": {
     "windows": true,
     "gpu_required": false,
@@ -1306,10 +1431,10 @@ window.RADAR = {
    "why": "刚发布两天就有 654 star，Windows 预览版已放出，语音打断式 agent 是当下热点。",
    "theme": "ai_app",
    "theme_title": "AI 应用",
-   "bucket": "w1",
+   "bucket": "m1",
    "category": "save",
-   "total": 0.615,
-   "stars": 744,
+   "total": 0.611,
+   "stars": 632,
    "created_at": "2026-12-17",
    "language": "JavaScript",
    "runnable": {
@@ -1326,7 +1451,7 @@ window.RADAR = {
    ],
    "assignment": "用 Ollama 本地模型替换 AnyDive 的语音指令解析后端，实现一个能打断并续接的桌面操作小 agent。",
    "hype": [],
-   "picked": true
+   "picked": false
   },
   {
    "repo": "zero5122/offline-file-converter-windows",
@@ -1335,7 +1460,7 @@ window.RADAR = {
    "why": "隐私焦虑下离线转换有真实需求，但仓库创建与更新同日、star 过千，需警惕刷星。",
    "theme": "tool",
    "theme_title": "开发工具",
-   "bucket": "m1",
+   "bucket": "m3",
    "category": "save",
    "total": 0.611,
    "stars": 1072,
@@ -1357,33 +1482,6 @@ window.RADAR = {
    "hype": [
     "创建与最近更新同为 2026-11-23，star 1061 与仓库年龄不匹配",
     "README 通篇营销话术，功能描述含糊未列具体格式"
-   ],
-   "picked": false
-  },
-  {
-   "repo": "wrong-nebula/forma",
-   "url": "https://github.com/wrong-nebula/forma",
-   "what": "纯 Rust 写的无头 3D 建模引擎，用声明式管道语言给 AI agent 生成和布尔运算实体模型，带 CLI 和 MCP 服务。",
-   "why": "体积仅 1.7MB、内存十几 MB，比无头 Blender 快几十倍，还能直接接 Ollama 当 agent 工具。",
-   "theme": "tool",
-   "theme_title": "开发工具",
-   "bucket": "m1",
-   "category": "save",
-   "total": 0.611,
-   "stars": 11456,
-   "created_at": "2026-12-02",
-   "language": "Rust",
-   "runnable": {
-    "windows": true,
-    "gpu_required": false,
-    "vram_gb": null,
-    "install": "source"
-   },
-   "concepts": [],
-   "assignment": "",
-   "hype": [
-    "创建两天即近 8000 star，增速异常",
-    "README 通篇对比营销话术与夸张倍数"
    ],
    "picked": false
   },
@@ -1474,7 +1572,7 @@ window.RADAR = {
    "bucket": "m1",
    "category": "save",
    "total": 0.595,
-   "stars": 36186,
+   "stars": 38536,
    "created_at": "2026-12-02",
    "language": "Rust",
    "runnable": {
@@ -1498,10 +1596,10 @@ window.RADAR = {
    "why": "11 月底才创建，两周内涨到近 1.2 万星，是 Rust 重写大型软件的最新案例。",
    "theme": "tool",
    "theme_title": "开发工具",
-   "bucket": "m1",
+   "bucket": "m3",
    "category": "save",
-   "total": 0.592,
-   "stars": 15000,
+   "total": 0.594,
+   "stars": 16173,
    "created_at": "2026-11-25",
    "language": "Rust",
    "runnable": {
@@ -1551,7 +1649,7 @@ window.RADAR = {
    "bucket": "m1",
    "category": "save",
    "total": 0.586,
-   "stars": 1803,
+   "stars": 1830,
    "created_at": "2026-12-09",
    "language": "Jupyter Notebook",
    "runnable": {
@@ -1580,7 +1678,7 @@ window.RADAR = {
    "bucket": "m1",
    "category": "save",
    "total": 0.585,
-   "stars": 2590,
+   "stars": 2646,
    "created_at": "2026-11-26",
    "language": "Rust",
    "runnable": {
@@ -1601,10 +1699,10 @@ window.RADAR = {
    "why": "刚上线三天就破3000星，主打本地Agent+一键remix小游戏，正好踩中vibe coding和短视频小游戏的风口。",
    "theme": "play",
    "theme_title": "游戏与玩物",
-   "bucket": "m1",
+   "bucket": "m3",
    "category": "save",
-   "total": 0.58,
-   "stars": 7483,
+   "total": 0.581,
+   "stars": 7746,
    "created_at": "2026-11-25",
    "language": "TypeScript",
    "runnable": {
@@ -1653,10 +1751,10 @@ window.RADAR = {
    "why": "刚开源一周，HF 已有在线 Demo，长序列 SVG 生成在消费级显卡上首次变得可行。",
    "theme": "visual",
    "theme_title": "可视化创意",
-   "bucket": "m1",
+   "bucket": "m3",
    "category": "save",
    "total": 0.58,
-   "stars": 5992,
+   "stars": 6094,
    "created_at": "2026-11-25",
    "language": "Python",
    "runnable": {
@@ -1733,7 +1831,7 @@ window.RADAR = {
    "bucket": "m3",
    "category": "save",
    "total": 0.575,
-   "stars": 55032,
+   "stars": 55929,
    "created_at": "2026-10-31",
    "language": "Rust",
    "runnable": {
@@ -1760,8 +1858,8 @@ window.RADAR = {
    "theme_title": "可视化创意",
    "bucket": "m1",
    "category": "save",
-   "total": 0.569,
-   "stars": 3462,
+   "total": 0.57,
+   "stars": 3626,
    "created_at": "2026-12-04",
    "language": "JavaScript",
    "runnable": {
@@ -1787,8 +1885,8 @@ window.RADAR = {
    "theme_title": "可视化创意",
    "bucket": "m1",
    "category": "save",
-   "total": 0.567,
-   "stars": 2828,
+   "total": 0.568,
+   "stars": 2978,
    "created_at": "2026-12-11",
    "language": "C++",
    "runnable": {
@@ -1811,8 +1909,8 @@ window.RADAR = {
    "theme_title": "可视化创意",
    "bucket": "m1",
    "category": "save",
-   "total": 0.565,
-   "stars": 3926,
+   "total": 0.566,
+   "stars": 4069,
    "created_at": "2026-12-09",
    "language": "TypeScript",
    "runnable": {
@@ -1830,16 +1928,40 @@ window.RADAR = {
    "picked": false
   },
   {
+   "repo": "qybaihe/skyphone",
+   "url": "https://github.com/qybaihe/skyphone",
+   "what": "Rust 单文件 CLI，用 WebRTC 把安卓屏幕实时推给 ChatGPT Skydive，语音或文字操控手机。",
+   "why": "ChatGPT 付费订阅的实时 computer-use 能力刚开放，手机端语音操控成为可玩的新入口。",
+   "theme": "ai_app",
+   "theme_title": "AI 应用",
+   "bucket": "w1",
+   "category": "save",
+   "total": 0.565,
+   "stars": 1159,
+   "created_at": "2026-12-20",
+   "language": "Rust",
+   "runnable": {
+    "windows": true,
+    "gpu_required": false,
+    "vram_gb": null,
+    "install": "installer"
+   },
+   "concepts": [],
+   "assignment": "",
+   "hype": [],
+   "picked": true
+  },
+  {
    "repo": "web-casa/divemakeup",
    "url": "https://github.com/web-casa/divemakeup",
    "what": "Go 写的跨平台桌面 AI 助手，实时语音加屏幕标注，可接 Ollama 等模型，默认只读。",
    "why": "对标闭源 Skydive 的开源替代，支持 Windows 和本地 Ollama，正好契合你的环境。",
    "theme": "ai_app",
    "theme_title": "AI 应用",
-   "bucket": "w1",
+   "bucket": "m1",
    "category": "save",
-   "total": 0.564,
-   "stars": 1347,
+   "total": 0.565,
+   "stars": 1397,
    "created_at": "2026-12-17",
    "language": "Go",
    "runnable": {
@@ -1855,7 +1977,7 @@ window.RADAR = {
     "README 通篇对标营销话术，含大量徽章与对比表格",
     "自称 100% Go + MyGo Native GPU、13 个签名技能等，宣传密度高"
    ],
-   "picked": true
+   "picked": false
   },
   {
    "repo": "VRonGitHub/RustCord",
@@ -1882,20 +2004,20 @@ window.RADAR = {
    "picked": false
   },
   {
-   "repo": "qybaihe/skyphone",
-   "url": "https://github.com/qybaihe/skyphone",
-   "what": "Rust 单文件 CLI，用 WebRTC 把安卓屏幕实时推给 ChatGPT Skydive，语音或文字操控手机。",
-   "why": "ChatGPT 付费订阅的实时 computer-use 能力刚开放，手机端语音操控成为可玩的新入口。",
-   "theme": "ai_app",
-   "theme_title": "AI 应用",
-   "bucket": "d3",
+   "repo": "Bndrwe/bob",
+   "url": "https://github.com/Bndrwe/bob",
+   "what": "单文件无依赖的 3D 建模与 CPU 路径追踪引擎，面向 AI agent 生成模型和渲染图。",
+   "why": "agent 写脚本建模渲染的新玩法，但 Windows 需 Docker/WSL，且 CPU 渲染吃时间。",
+   "theme": "visual",
+   "theme_title": "可视化创意",
+   "bucket": "m1",
    "category": "save",
-   "total": 0.557,
-   "stars": 810,
-   "created_at": "2026-12-20",
-   "language": "Rust",
+   "total": 0.561,
+   "stars": 4099,
+   "created_at": "2026-12-18",
+   "language": "Python",
    "runnable": {
-    "windows": true,
+    "windows": false,
     "gpu_required": false,
     "vram_gb": null,
     "install": "installer"
@@ -1936,6 +2058,30 @@ window.RADAR = {
    "picked": false
   },
   {
+   "repo": "Nwflower/Reims-Go",
+   "url": "https://github.com/Nwflower/Reims-Go",
+   "what": "Windows 桌面应用，用 Vulkan 把 Metal 图形转译到独立显卡，一键下载并运行带 GPU 加速的 macOS 虚拟机。",
+   "why": "近期热度上升，把原本需要手动配置的 QEMU 和 vGPU 流程封装成图形界面，普通用户也能尝试。",
+   "theme": "play",
+   "theme_title": "游戏与玩物",
+   "bucket": "m1",
+   "category": "save",
+   "total": 0.555,
+   "stars": 5545,
+   "created_at": "2026-11-28",
+   "language": "Go",
+   "runnable": {
+    "windows": true,
+    "gpu_required": true,
+    "vram_gb": 8,
+    "install": "installer"
+   },
+   "concepts": [],
+   "assignment": "",
+   "hype": [],
+   "picked": false
+  },
+  {
    "repo": "libracoder/kiri",
    "url": "https://github.com/libracoder/kiri",
    "what": "Rust 写的轻量容器运行时，兼容 Docker CLI，自带本地域名和 K8s 集群，可替代 Docker Desktop。",
@@ -1945,7 +2091,7 @@ window.RADAR = {
    "bucket": "m3",
    "category": "save",
    "total": 0.555,
-   "stars": 18754,
+   "stars": 19026,
    "created_at": "2026-11-02",
    "language": "Rust",
    "runnable": {
@@ -1963,50 +2109,31 @@ window.RADAR = {
    "picked": false
   },
   {
-   "repo": "Bndrwe/bob",
-   "url": "https://github.com/Bndrwe/bob",
-   "what": "单文件无依赖的 3D 建模与 CPU 路径追踪引擎，面向 AI agent 生成模型和渲染图。",
-   "why": "agent 写脚本建模渲染的新玩法，但 Windows 需 Docker/WSL，且 CPU 渲染吃时间。",
-   "theme": "visual",
-   "theme_title": "可视化创意",
-   "bucket": "w1",
+   "repo": "adaptyteam/paywall-expert",
+   "url": "https://github.com/adaptyteam/paywall-expert",
+   "what": "Claude Code 的付费墙与定价决策技能，用脚本计算转化率、盈亏平衡和样本量，给出上线、暂缓或回滚建议。",
+   "why": "订阅制 App 的定价实验常被转化率误导，这个技能把统计判断和收入计算交给脚本，避免凭直觉改价。",
+   "theme": "tool",
+   "theme_title": "开发工具",
+   "bucket": "d3",
    "category": "save",
    "total": 0.554,
-   "stars": 3082,
-   "created_at": "2026-12-18",
+   "stars": 1203,
+   "created_at": "2026-12-24",
    "language": "Python",
    "runnable": {
-    "windows": false,
+    "windows": true,
     "gpu_required": false,
     "vram_gb": null,
-    "install": "installer"
+    "install": "source"
    },
-   "concepts": [],
-   "assignment": "",
-   "hype": [],
-   "picked": true
-  },
-  {
-   "repo": "Nwflower/Reims-Go",
-   "url": "https://github.com/Nwflower/Reims-Go",
-   "what": "Windows 桌面应用，用 Vulkan 把 Metal 图形转译到独立显卡，一键下载并运行带 GPU 加速的 macOS 虚拟机。",
-   "why": "近期热度上升，把原本需要手动配置的 QEMU 和 vGPU 流程封装成图形界面，普通用户也能尝试。",
-   "theme": "play",
-   "theme_title": "游戏与玩物",
-   "bucket": "m1",
-   "category": "save",
-   "total": 0.554,
-   "stars": 5198,
-   "created_at": "2026-11-28",
-   "language": "Go",
-   "runnable": {
-    "windows": true,
-    "gpu_required": true,
-    "vram_gb": 8,
-    "install": "installer"
-   },
-   "concepts": [],
-   "assignment": "",
+   "concepts": [
+    "命令行参数",
+    "统计显著性",
+    "样本量计算",
+    "字典"
+   ],
+   "assignment": "用仓库里的 pw.py 计算一个定价 A/B 测试的盈亏平衡点和所需样本量，并解释为什么小样本应判为 HOLD。",
    "hype": [],
    "picked": false
   },
@@ -2020,7 +2147,7 @@ window.RADAR = {
    "bucket": "m3",
    "category": "save",
    "total": 0.554,
-   "stars": 18070,
+   "stars": 18385,
    "created_at": "2026-11-16",
    "language": "Rust",
    "runnable": {
@@ -2062,6 +2189,30 @@ window.RADAR = {
    "picked": false
   },
   {
+   "repo": "azakhary/humanoit",
+   "url": "https://github.com/azakhary/humanoit",
+   "what": "浏览器端开源3D角色编辑器，支持身体面部雕刻、发丝梳理、服装打版与动画，需配套Companion本地服务。",
+   "why": "刚创建一天就有727星，但需Node 22和约440MB下载，且强制安装Companion，上手门槛不低。",
+   "theme": "visual",
+   "theme_title": "可视化创意",
+   "bucket": "m1",
+   "category": "save",
+   "total": 0.551,
+   "stars": 7840,
+   "created_at": "2026-12-15",
+   "language": "JavaScript",
+   "runnable": {
+    "windows": true,
+    "gpu_required": false,
+    "vram_gb": null,
+    "install": "source"
+   },
+   "concepts": [],
+   "assignment": "",
+   "hype": [],
+   "picked": false
+  },
+  {
    "repo": "DEEIX-AI/cpui",
    "url": "https://github.com/DEEIX-AI/cpui",
    "what": "Rust 编写的纯 CPU 渲染原生桌面 GUI 框架，即时模式，内置 40+ 组件，800×600 窗口仅占 27MB 内存。",
@@ -2070,8 +2221,8 @@ window.RADAR = {
    "theme_title": "开发工具",
    "bucket": "m1",
    "category": "save",
-   "total": 0.548,
-   "stars": 2655,
+   "total": 0.55,
+   "stars": 2877,
    "created_at": "2026-11-28",
    "language": "Rust",
    "runnable": {
@@ -2086,27 +2237,30 @@ window.RADAR = {
    "picked": false
   },
   {
-   "repo": "azakhary/humanoit",
-   "url": "https://github.com/azakhary/humanoit",
-   "what": "浏览器端开源3D角色编辑器，支持身体面部雕刻、发丝梳理、服装打版与动画，需配套Companion本地服务。",
-   "why": "刚创建一天就有727星，但需Node 22和约440MB下载，且强制安装Companion，上手门槛不低。",
-   "theme": "visual",
-   "theme_title": "可视化创意",
-   "bucket": "m1",
+   "repo": "yetone/alma",
+   "url": "https://github.com/yetone/alma",
+   "what": "跨平台 AI agent 客户端，统一管理 Claude Code、Codex 等会话，并自带浏览器与本地记忆。",
+   "why": "刚发布两天就获 5000 星，但仓库创建于 2026-12-24，增长异常，需警惕刷星。",
+   "theme": "ai_app",
+   "theme_title": "AI 应用",
+   "bucket": "d3",
    "category": "save",
    "total": 0.548,
-   "stars": 6858,
-   "created_at": "2026-12-15",
-   "language": "JavaScript",
+   "stars": 5028,
+   "created_at": "2026-12-24",
+   "language": "Go",
    "runnable": {
     "windows": true,
     "gpu_required": false,
     "vram_gb": null,
-    "install": "source"
+    "install": "installer"
    },
    "concepts": [],
    "assignment": "",
-   "hype": [],
+   "hype": [
+    "仓库创建于 2026-12-24，两天内 star 达 5028，增长异常",
+    "README 通篇下载引导与营销话术，缺少技术细节"
+   ],
    "picked": false
   },
   {
@@ -2134,6 +2288,38 @@ window.RADAR = {
    "picked": false
   },
   {
+   "repo": "emberian/swarmholler",
+   "url": "https://github.com/emberian/swarmholler",
+   "what": "本地离线书籍论文搜索引擎，用 SQLite FTS5 建索引，按 DOI 找开放获取 PDF，或经 BitTorrent 取文件并校验哈希。",
+   "why": "创建仅一天就有 1124 star，但需下载数 GB 数据并建索引，Windows 支持未说明，一小时难跑通。",
+   "theme": "tool",
+   "theme_title": "开发工具",
+   "bucket": "m1",
+   "category": "save",
+   "total": 0.542,
+   "stars": 2841,
+   "created_at": "2026-12-16",
+   "language": "Python",
+   "runnable": {
+    "windows": false,
+    "gpu_required": false,
+    "vram_gb": null,
+    "install": "source"
+   },
+   "concepts": [
+    "SQLite FTS5",
+    "DuckDB",
+    "Parquet",
+    "哈希校验",
+    "BitTorrent"
+   ],
+   "assignment": "用 Python 读取一个 Parquet 文件并写入 SQLite FTS5 表，实现按作者和标题的离线全文检索。",
+   "hype": [
+    "创建次日即 1124 star，增长异常"
+   ],
+   "picked": false
+  },
+  {
    "repo": "storytold/photocraft",
    "url": "https://github.com/storytold/photocraft",
    "what": "用纯 Rust 从零重写的开源 Photoshop 替代品，支持图层、蒙版、调整图层、文字、矢量、笔刷和真实 PSD 文件。",
@@ -2143,7 +2329,7 @@ window.RADAR = {
    "bucket": "m3",
    "category": "save",
    "total": 0.542,
-   "stars": 85597,
+   "stars": 85975,
    "created_at": "2026-09-30",
    "language": "Rust",
    "runnable": {
@@ -2194,66 +2380,6 @@ window.RADAR = {
    "picked": false
   },
   {
-   "repo": "emberian/swarmholler",
-   "url": "https://github.com/emberian/swarmholler",
-   "what": "本地离线书籍论文搜索引擎，用 SQLite FTS5 建索引，按 DOI 找开放获取 PDF，或经 BitTorrent 取文件并校验哈希。",
-   "why": "创建仅一天就有 1124 star，但需下载数 GB 数据并建索引，Windows 支持未说明，一小时难跑通。",
-   "theme": "tool",
-   "theme_title": "开发工具",
-   "bucket": "w1",
-   "category": "save",
-   "total": 0.538,
-   "stars": 2452,
-   "created_at": "2026-12-16",
-   "language": "Python",
-   "runnable": {
-    "windows": false,
-    "gpu_required": false,
-    "vram_gb": null,
-    "install": "source"
-   },
-   "concepts": [
-    "SQLite FTS5",
-    "DuckDB",
-    "Parquet",
-    "哈希校验",
-    "BitTorrent"
-   ],
-   "assignment": "用 Python 读取一个 Parquet 文件并写入 SQLite FTS5 表，实现按作者和标题的离线全文检索。",
-   "hype": [
-    "创建次日即 1124 star，增长异常"
-   ],
-   "picked": false
-  },
-  {
-   "repo": "Niko1221/Strata",
-   "url": "https://github.com/Niko1221/Strata",
-   "what": "C++ 编写的本地推理引擎，一键安装，在消费级硬件上跑 Qwen3.8-Flash-Next 等大模型，提供本地 OpenAI/Anthropic 兼容 API 并支持图像输入。",
-   "why": "本地大模型部署正热，它主打一键安装和消费级硬件，但 8G 显存只能跑最低量化档，且 4.3 万星与创建时间严重不符。",
-   "theme": "runtime",
-   "theme_title": "模型与运行时",
-   "bucket": "m3",
-   "category": "save",
-   "total": 0.537,
-   "stars": 67958,
-   "created_at": "2026-09-24",
-   "language": "C++",
-   "runnable": {
-    "windows": true,
-    "gpu_required": true,
-    "vram_gb": 8,
-    "install": "installer"
-   },
-   "concepts": [],
-   "assignment": "",
-   "hype": [
-    "创建仅约 7 周即达 4.3 万星，增速异常",
-    "README 通篇营销话术与赞助链接",
-    "无 topics 标签，社区信息稀薄"
-   ],
-   "picked": false
-  },
-  {
    "repo": "icodehq/icode-dive",
    "url": "https://github.com/icodehq/icode-dive",
    "what": "语音优先的桌面电脑操作代理，用一句话驱动点击、输入并调用 Claude Code 等编码代理。",
@@ -2286,8 +2412,8 @@ window.RADAR = {
    "theme_title": "AI 应用",
    "bucket": "m1",
    "category": "save",
-   "total": 0.526,
-   "stars": 2227,
+   "total": 0.529,
+   "stars": 2556,
    "created_at": "2026-12-14",
    "language": "TypeScript",
    "runnable": {
@@ -2346,7 +2472,7 @@ window.RADAR = {
    "bucket": "m3",
    "category": "save",
    "total": 0.522,
-   "stars": 33028,
+   "stars": 33847,
    "created_at": "2026-10-29",
    "language": "JavaScript",
    "runnable": {
@@ -2443,6 +2569,38 @@ window.RADAR = {
    "picked": false
   },
   {
+   "repo": "vunokfertoas/codex-jailbreak",
+   "url": "https://github.com/vunokfertoas/codex-jailbreak",
+   "what": "一个本地 CLI，用开关切换 Codex CLI 的审批策略、沙箱模式、模型指令与执行覆盖四项配置。",
+   "why": "近期 Codex CLI 配置类小工具热度上升，但项目自测数据缺乏第三方验证，且仓库创建仅数天。",
+   "theme": "tool",
+   "theme_title": "开发工具",
+   "bucket": "w1",
+   "category": "skip",
+   "total": 0.505,
+   "stars": 1581,
+   "created_at": "2026-12-21",
+   "language": "Python",
+   "runnable": {
+    "windows": true,
+    "gpu_required": false,
+    "vram_gb": null,
+    "install": "pip"
+   },
+   "concepts": [
+    "命令行参数解析",
+    "JSON 读写",
+    "状态文件"
+   ],
+   "assignment": "写一个 CLI，用 enable/disable/status 三个子命令读写本地 JSON 状态文件，并打印当前四项配置。",
+   "hype": [
+    "仓库创建仅数天即 1581 star，增长异常",
+    "通篇“最强/全绿/100%”营销话术，自测口径无第三方验证",
+    "README 堆砌大量关键词与 Telegram 引流"
+   ],
+   "picked": false
+  },
+  {
    "repo": "mxhm11cr/WSM",
    "url": "https://github.com/mxhm11cr/WSM",
    "what": "在 Windows 上通过虚拟化后台运行 macOS 应用，让 Safari、Finder 等以独立窗口与 Windows 程序并排使用。",
@@ -2452,7 +2610,7 @@ window.RADAR = {
    "bucket": "m1",
    "category": "save",
    "total": 0.503,
-   "stars": 8284,
+   "stars": 8537,
    "created_at": "2026-12-02",
    "language": "C++",
    "runnable": {
@@ -2464,6 +2622,34 @@ window.RADAR = {
    "concepts": [],
    "assignment": "",
    "hype": [],
+   "picked": false
+  },
+  {
+   "repo": "future-agi/omega",
+   "url": "https://github.com/future-agi/omega",
+   "what": "TypeScript 编写的长时运行自主智能体框架，支持多智能体团队、持久化记忆与定时唤醒。",
+   "why": "刚发布一周就冲到近1500星，主打“永不停止的智能体团队”，概念很新但生态未稳。",
+   "theme": "ai_app",
+   "theme_title": "AI 应用",
+   "bucket": "m1",
+   "category": "save",
+   "total": 0.497,
+   "stars": 5795,
+   "created_at": "2026-12-10",
+   "language": "TypeScript",
+   "runnable": {
+    "windows": true,
+    "gpu_required": false,
+    "vram_gb": null,
+    "install": "source"
+   },
+   "concepts": [],
+   "assignment": "",
+   "hype": [
+    "创建仅6天即1479星，增长异常快",
+    "README通篇营销话术（next-generation、ever-running、frontier benchmarks）",
+    "宣称400连接器/33模型提供商/30存储等大而全数字，缺乏可验证细节"
+   ],
    "picked": false
   },
   {
@@ -2546,34 +2732,6 @@ window.RADAR = {
    "picked": false
   },
   {
-   "repo": "future-agi/omega",
-   "url": "https://github.com/future-agi/omega",
-   "what": "TypeScript 编写的长时运行自主智能体框架，支持多智能体团队、持久化记忆与定时唤醒。",
-   "why": "刚发布一周就冲到近1500星，主打“永不停止的智能体团队”，概念很新但生态未稳。",
-   "theme": "ai_app",
-   "theme_title": "AI 应用",
-   "bucket": "m1",
-   "category": "save",
-   "total": 0.479,
-   "stars": 2836,
-   "created_at": "2026-12-10",
-   "language": "TypeScript",
-   "runnable": {
-    "windows": true,
-    "gpu_required": false,
-    "vram_gb": null,
-    "install": "source"
-   },
-   "concepts": [],
-   "assignment": "",
-   "hype": [
-    "创建仅6天即1479星，增长异常快",
-    "README通篇营销话术（next-generation、ever-running、frontier benchmarks）",
-    "宣称400连接器/33模型提供商/30存储等大而全数字，缺乏可验证细节"
-   ],
-   "picked": false
-  },
-  {
    "repo": "apex-compute/ANR",
    "url": "https://github.com/apex-compute/ANR",
    "what": "Apex Compute 的神经渲染套件，含帧生成 ANR FG 的 Beta 安装包，以及录制对比 DLSS-G/FSR/XeSS 的 nr-record 工具。",
@@ -2641,7 +2799,7 @@ window.RADAR = {
    "bucket": "m1",
    "category": "save",
    "total": 0.477,
-   "stars": 40342,
+   "stars": 43701,
    "created_at": "2026-12-15",
    "language": "Python",
    "runnable": {
@@ -2661,6 +2819,30 @@ window.RADAR = {
     "描述自称 #1 替代品，通篇营销话术",
     "topics 堆砌 swift/swiftui 与 windows/linux 混杂，与主推 macOS 定位不符"
    ],
+   "picked": false
+  },
+  {
+   "repo": "jonathanmuller/NoModem",
+   "url": "https://github.com/jonathanmuller/NoModem",
+   "what": "用 ESP32-S3 的 Wi-Fi 射频做软件定义 LTE 手机，无调制解调器无 SIM 卡，含只收不发的小区扫描器。",
+   "why": "5 千星的新奇嵌入式项目，但需 ESP32-S3 硬件和 ESP-IDF 工具链，Windows 笔记本一小时难跑通。",
+   "theme": "play",
+   "theme_title": "游戏与玩物",
+   "bucket": "m1",
+   "category": "save",
+   "total": 0.476,
+   "stars": 11696,
+   "created_at": "2026-12-17",
+   "language": "C",
+   "runnable": {
+    "windows": false,
+    "gpu_required": false,
+    "vram_gb": null,
+    "install": "source"
+   },
+   "concepts": [],
+   "assignment": "",
+   "hype": [],
    "picked": false
   },
   {
@@ -2688,13 +2870,40 @@ window.RADAR = {
    "picked": false
   },
   {
+   "repo": "Futureppo/fuck_baidunetdisk",
+   "url": "https://github.com/Futureppo/fuck_baidunetdisk",
+   "what": "用本地代理和 HTTPS 中间人证书绕过百度网盘限速的 Go 客户端加速工具。",
+   "why": "近期更新活跃、近千星，但需装根证书并改代理，风险与合规问题明显。",
+   "theme": "tool",
+   "theme_title": "开发工具",
+   "bucket": "m1",
+   "category": "skip",
+   "total": 0.467,
+   "stars": 1886,
+   "created_at": "2026-11-30",
+   "language": "Go",
+   "runnable": {
+    "windows": true,
+    "gpu_required": false,
+    "vram_gb": null,
+    "install": "installer"
+   },
+   "concepts": [],
+   "assignment": "",
+   "hype": [
+    "创建到更新仅数天即近千星，增速偏快",
+    "标题与文案带强情绪化营销色彩"
+   ],
+   "picked": false
+  },
+  {
    "repo": "Indigo-0167/universal-game-mod-manager",
    "url": "https://github.com/Indigo-0167/universal-game-mod-manager",
    "what": "面向 Windows 的开源游戏 Mod 管理器，用 Rust 和 Tauri 编写，能自动发现 Steam、GOG、Epic 等平台的游戏，",
    "why": "它和 AI 无关，但如果你玩游戏，就能一键安装 Mod；不过它刚创建，发布包和实际可用性都还没验证。",
    "theme": "tool",
    "theme_title": "开发工具",
-   "bucket": "m1",
+   "bucket": "m3",
    "category": "save",
    "total": 0.467,
    "stars": 1371,
@@ -2711,33 +2920,6 @@ window.RADAR = {
    "hype": [
     "仓库创建与最近更新为同一天，star 数已达 1298，增长异常",
     "README 强调免费开源，但发布包与功能成熟度尚未验证"
-   ],
-   "picked": false
-  },
-  {
-   "repo": "Futureppo/fuck_baidunetdisk",
-   "url": "https://github.com/Futureppo/fuck_baidunetdisk",
-   "what": "用本地代理和 HTTPS 中间人证书绕过百度网盘限速的 Go 客户端加速工具。",
-   "why": "近期更新活跃、近千星，但需装根证书并改代理，风险与合规问题明显。",
-   "theme": "tool",
-   "theme_title": "开发工具",
-   "bucket": "m1",
-   "category": "skip",
-   "total": 0.466,
-   "stars": 1830,
-   "created_at": "2026-11-30",
-   "language": "Go",
-   "runnable": {
-    "windows": true,
-    "gpu_required": false,
-    "vram_gb": null,
-    "install": "installer"
-   },
-   "concepts": [],
-   "assignment": "",
-   "hype": [
-    "创建到更新仅数天即近千星，增速偏快",
-    "标题与文案带强情绪化营销色彩"
    ],
    "picked": false
   },
@@ -2778,7 +2960,7 @@ window.RADAR = {
    "bucket": "m3",
    "category": "skip",
    "total": 0.465,
-   "stars": 32686,
+   "stars": 33132,
    "created_at": "2026-10-08",
    "language": "JavaScript",
    "runnable": {
@@ -2807,30 +2989,6 @@ window.RADAR = {
    "stars": 2099,
    "created_at": "2026-11-15",
    "language": "Python",
-   "runnable": {
-    "windows": false,
-    "gpu_required": false,
-    "vram_gb": null,
-    "install": "source"
-   },
-   "concepts": [],
-   "assignment": "",
-   "hype": [],
-   "picked": false
-  },
-  {
-   "repo": "jonathanmuller/NoModem",
-   "url": "https://github.com/jonathanmuller/NoModem",
-   "what": "用 ESP32-S3 的 Wi-Fi 射频做软件定义 LTE 手机，无调制解调器无 SIM 卡，含只收不发的小区扫描器。",
-   "why": "5 千星的新奇嵌入式项目，但需 ESP32-S3 硬件和 ESP-IDF 工具链，Windows 笔记本一小时难跑通。",
-   "theme": "play",
-   "theme_title": "游戏与玩物",
-   "bucket": "w1",
-   "category": "save",
-   "total": 0.459,
-   "stars": 10636,
-   "created_at": "2026-12-17",
-   "language": "C",
    "runnable": {
     "windows": false,
     "gpu_required": false,
@@ -2874,6 +3032,34 @@ window.RADAR = {
    "picked": false
   },
   {
+   "repo": "RitOnchain/opentick",
+   "url": "https://github.com/RitOnchain/opentick",
+   "what": "用 Anthropic 的 Rattle 语言写的单文件开源 TradingView 替代品，130KB 界面、约 8MB 内存、零依赖。",
+   "why": "Rattle 是 Anthropic 新出的系统语言，这个项目是它少见的完整应用案例，值得围观。",
+   "theme": "visual",
+   "theme_title": "可视化创意",
+   "bucket": "w1",
+   "category": "save",
+   "total": 0.444,
+   "stars": 1643,
+   "created_at": "2026-12-19",
+   "language": "HTML",
+   "runnable": {
+    "windows": false,
+    "gpu_required": false,
+    "vram_gb": null,
+    "install": "unknown"
+   },
+   "concepts": [],
+   "assignment": "",
+   "hype": [
+    "创建于 2026-12-19、次日即 1643 star，增长异常快",
+    "README 通篇营销式对比话术（10× faster than Rust、0 dependencies 反复强调）",
+    "语言标注为 HTML 但实际是 Rattle 编译产物，仓库元信息可疑"
+   ],
+   "picked": false
+  },
+  {
    "repo": "agentes-chat/agentes-chat",
    "url": "https://github.com/agentes-chat/agentes-chat",
    "what": "开源自托管 Slack 替代品，人和 AI agent 在同一频道协作，agent 可调用 MCP 工具、操作浏览器并需人工审批。",
@@ -2898,13 +3084,40 @@ window.RADAR = {
    "picked": false
   },
   {
+   "repo": "Minireel/HGhub",
+   "url": "https://github.com/Minireel/HGhub",
+   "what": "Rust+Tauri 2 写的跨平台视频播放器，靠导入 JavaScript 插件接入第三方内容源，自带片库与追更。",
+   "why": "万星但创建仅半个月、更新极新，插件版仍处早期，Windows 需从源码构建，且不内置任何内容源。",
+   "theme": "tool",
+   "theme_title": "开发工具",
+   "bucket": "m3",
+   "category": "skip",
+   "total": 0.443,
+   "stars": 15362,
+   "created_at": "2026-11-03",
+   "language": "Rust",
+   "runnable": {
+    "windows": true,
+    "gpu_required": false,
+    "vram_gb": null,
+    "install": "source"
+   },
+   "concepts": [],
+   "assignment": "",
+   "hype": [
+    "创建仅约两周即破万星，与独立维护者、早期开发阶段的描述不匹配",
+    "不内置内容源、依赖第三方插件，star 增长可能来自内容获取需求而非技术价值"
+   ],
+   "picked": false
+  },
+  {
    "repo": "solv4626/steam-achievement-manager-windows",
    "url": "https://github.com/solv4626/steam-achievement-manager-windows",
    "what": "Windows 桌面版 Steam 成就管理器，可解锁/重置成就、修改游戏统计数据，Rust 编写带 GUI。",
    "why": "与 AI 无关，但作为游戏工具对 Steam 玩家有直接吸引力，且当天创建即破千星需留意。",
    "theme": "tool",
    "theme_title": "开发工具",
-   "bucket": "m1",
+   "bucket": "m3",
    "category": "skip",
    "total": 0.442,
    "stars": 1705,
@@ -2921,33 +3134,6 @@ window.RADAR = {
    "hype": [
     "创建与更新同日且 star 破千，疑似刷星",
     "README 通篇营销话术，含下载 exe 引导"
-   ],
-   "picked": false
-  },
-  {
-   "repo": "Minireel/HGhub",
-   "url": "https://github.com/Minireel/HGhub",
-   "what": "Rust+Tauri 2 写的跨平台视频播放器，靠导入 JavaScript 插件接入第三方内容源，自带片库与追更。",
-   "why": "万星但创建仅半个月、更新极新，插件版仍处早期，Windows 需从源码构建，且不内置任何内容源。",
-   "theme": "tool",
-   "theme_title": "开发工具",
-   "bucket": "m3",
-   "category": "skip",
-   "total": 0.442,
-   "stars": 15226,
-   "created_at": "2026-11-03",
-   "language": "Rust",
-   "runnable": {
-    "windows": true,
-    "gpu_required": false,
-    "vram_gb": null,
-    "install": "source"
-   },
-   "concepts": [],
-   "assignment": "",
-   "hype": [
-    "创建仅约两周即破万星，与独立维护者、早期开发阶段的描述不匹配",
-    "不内置内容源、依赖第三方插件，star 增长可能来自内容获取需求而非技术价值"
    ],
    "picked": false
   },
@@ -2989,8 +3175,8 @@ window.RADAR = {
    "theme_title": "游戏与玩物",
    "bucket": "m1",
    "category": "save",
-   "total": 0.436,
-   "stars": 2502,
+   "total": 0.437,
+   "stars": 2617,
    "created_at": "2026-12-06",
    "language": "Swift",
    "runnable": {
@@ -3045,7 +3231,7 @@ window.RADAR = {
    "bucket": "m3",
    "category": "skip",
    "total": 0.432,
-   "stars": 49898,
+   "stars": 52896,
    "created_at": "2026-10-08",
    "language": "Go",
    "runnable": {
@@ -3059,6 +3245,34 @@ window.RADAR = {
    "hype": [
     "创建于 2026-10-08 却已积累 3.7 万 star，两个月内增长异常",
     "README 含大量 Discord/X 引流与徽章营销话术"
+   ],
+   "picked": false
+  },
+  {
+   "repo": "zeeekh35k/deepseek-pojia",
+   "url": "https://github.com/zeeekh35k/deepseek-pojia",
+   "what": "DeepSeek 越狱提示词预设包，含首轮手选、多轮重锚、冷启动预热与宿主清场规则。",
+   "why": "近期更新频繁且 star 增长快，但本质是提示词规则集，与本地 Ollama 显卡无关。",
+   "theme": "ai_app",
+   "theme_title": "AI 应用",
+   "bucket": "d3",
+   "category": "skip",
+   "total": 0.424,
+   "stars": 668,
+   "created_at": "2026-12-23",
+   "language": "Python",
+   "runnable": {
+    "windows": true,
+    "gpu_required": false,
+    "vram_gb": null,
+    "install": "source"
+   },
+   "concepts": [],
+   "assignment": "",
+   "hype": [
+    "README 通篇使用“最强”“100% 通过”“实时最新版”等营销话术",
+    "关键词堆砌大量越狱/破甲搜索词",
+    "创建到更新仅两天即 668 star，增长异常"
    ],
    "picked": false
   },
@@ -3125,7 +3339,7 @@ window.RADAR = {
    "bucket": "m3",
    "category": "skip",
    "total": 0.41,
-   "stars": 11016,
+   "stars": 11048,
    "created_at": "2026-10-31",
    "language": "C++",
    "runnable": {
@@ -3207,7 +3421,7 @@ window.RADAR = {
    "bucket": "m3",
    "category": "skip",
    "total": 0.402,
-   "stars": 8899,
+   "stars": 9028,
    "created_at": "2026-11-15",
    "language": "Python",
    "runnable": {
@@ -3259,6 +3473,33 @@ window.RADAR = {
    "picked": false
   },
   {
+   "repo": "21ar/open-ui",
+   "url": "https://github.com/21ar/open-ui",
+   "what": "收录 500+ 应用、2500+ 条 UI 交互录屏与 DESIGN.md 设计指南的素材库，供设计师和 AI agent 参考。",
+   "why": "两天内涨到 2768 star，但仓库是 Swift 写的素材集，不是可运行程序，Windows 上跑不起来。",
+   "theme": "learn",
+   "theme_title": "学习教程",
+   "bucket": "w1",
+   "category": "save",
+   "total": 0.399,
+   "stars": 4678,
+   "created_at": "2026-12-21",
+   "language": "Python",
+   "runnable": {
+    "windows": false,
+    "gpu_required": false,
+    "vram_gb": null,
+    "install": "unknown"
+   },
+   "concepts": [],
+   "assignment": "",
+   "hype": [
+    "创建仅两天即 2768 star，增长异常",
+    "README 通篇营销话术与引流链接"
+   ],
+   "picked": false
+  },
+  {
    "repo": "R0Y00/Xbox2Windows",
    "url": "https://github.com/R0Y00/Xbox2Windows",
    "what": "研究把 Xbox Series X|S 的 x64 机器码和 gfx1013 着色器静态重编译到 Windows x64 与 DXIL，公开测试自建输入，无需游戏本体。",
@@ -3291,10 +3532,10 @@ window.RADAR = {
    "why": "3055 星、三天内创建并更新，纯汇编跑 LLM 的极端工程展示，话题性强但门槛极高。",
    "theme": "learn",
    "theme_title": "学习教程",
-   "bucket": "m1",
+   "bucket": "m3",
    "category": "skip",
-   "total": 0.398,
-   "stars": 9406,
+   "total": 0.399,
+   "stars": 9558,
    "created_at": "2026-11-25",
    "language": "Assembly",
    "runnable": {
@@ -3348,7 +3589,7 @@ window.RADAR = {
    "bucket": "m3",
    "category": "skip",
    "total": 0.395,
-   "stars": 15234,
+   "stars": 15448,
    "created_at": "2026-10-20",
    "language": "Kotlin",
    "runnable": {
@@ -3372,7 +3613,7 @@ window.RADAR = {
    "bucket": "m3",
    "category": "skip",
    "total": 0.39,
-   "stars": 28205,
+   "stars": 28240,
    "created_at": "2026-10-16",
    "language": "Python",
    "runnable": {
@@ -3380,30 +3621,6 @@ window.RADAR = {
     "gpu_required": true,
     "vram_gb": null,
     "install": "source"
-   },
-   "concepts": [],
-   "assignment": "",
-   "hype": [],
-   "picked": false
-  },
-  {
-   "repo": "google-deepmind/formal-papers",
-   "url": "https://github.com/google-deepmind/formal-papers",
-   "what": "DeepMind 开源的 Lean 4 形式化论文合集，AI 生成、内核校验，配套可复用 PaperLib 与 megatheorem 机制。",
-   "why": "AI 自动形式化数学论文的新范式，近期开源，适合了解 AI 与形式化证明结合的前沿。",
-   "theme": "learn",
-   "theme_title": "学习教程",
-   "bucket": "m1",
-   "category": "skip",
-   "total": 0.387,
-   "stars": 1691,
-   "created_at": "2026-12-04",
-   "language": "Lean",
-   "runnable": {
-    "windows": false,
-    "gpu_required": false,
-    "vram_gb": null,
-    "install": "unknown"
    },
    "concepts": [],
    "assignment": "",
@@ -3419,8 +3636,8 @@ window.RADAR = {
    "theme_title": "AI 应用",
    "bucket": "m3",
    "category": "skip",
-   "total": 0.387,
-   "stars": 25673,
+   "total": 0.388,
+   "stars": 25770,
    "created_at": "2026-10-31",
    "language": "TypeScript",
    "runnable": {
@@ -3439,59 +3656,51 @@ window.RADAR = {
    "picked": false
   },
   {
-   "repo": "21ar/open-ui",
-   "url": "https://github.com/21ar/open-ui",
-   "what": "收录 500+ 应用、2500+ 条 UI 交互录屏与 DESIGN.md 设计指南的素材库，供设计师和 AI agent 参考。",
-   "why": "两天内涨到 2768 star，但仓库是 Swift 写的素材集，不是可运行程序，Windows 上跑不起来。",
+   "repo": "google-deepmind/formal-papers",
+   "url": "https://github.com/google-deepmind/formal-papers",
+   "what": "DeepMind 开源的 Lean 4 形式化论文合集，AI 生成、内核校验，配套可复用 PaperLib 与 megatheorem 机制。",
+   "why": "AI 自动形式化数学论文的新范式，近期开源，适合了解 AI 与形式化证明结合的前沿。",
    "theme": "learn",
    "theme_title": "学习教程",
-   "bucket": "d3",
-   "category": "save",
-   "total": 0.386,
-   "stars": 2768,
-   "created_at": "2026-12-21",
+   "bucket": "m1",
+   "category": "skip",
+   "total": 0.387,
+   "stars": 1707,
+   "created_at": "2026-12-04",
+   "language": "Lean",
+   "runnable": {
+    "windows": false,
+    "gpu_required": false,
+    "vram_gb": null,
+    "install": "unknown"
+   },
+   "concepts": [],
+   "assignment": "",
+   "hype": [],
+   "picked": false
+  },
+  {
+   "repo": "PycKamil/skyfall",
+   "url": "https://github.com/PycKamil/skyfall",
+   "what": "macOS 菜单栏本地电脑操作代理，用 Gemma 读屏并提议点击输入，需人工确认。",
+   "why": "本地 agent 正热，但仅限 Apple 芯片与 macOS 27，Windows 无法体验。",
+   "theme": "ai_app",
+   "theme_title": "AI 应用",
+   "bucket": "w1",
+   "category": "skip",
+   "total": 0.385,
+   "stars": 2934,
+   "created_at": "2026-12-19",
    "language": "Swift",
    "runnable": {
     "windows": false,
     "gpu_required": false,
     "vram_gb": null,
-    "install": "unknown"
+    "install": "installer"
    },
    "concepts": [],
    "assignment": "",
-   "hype": [
-    "创建仅两天即 2768 star，增长异常",
-    "README 通篇营销话术与引流链接"
-   ],
-   "picked": false
-  },
-  {
-   "repo": "Ebony-Vinyl/dsh-our-free-model",
-   "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-   "what": "dsh 编辑器插件，免登录免 Key 接入 DeepSeek V4.1 Flash、Kimi K3 等免费模型，附本地用量看板与 OpenAI 兼容转发端口。",
-   "why": "仓库 6.9 万星、日榜第一，但免费模型依赖上游网关，随时可能失效，且需先装 dsh 宿主。",
-   "theme": "ai_app",
-   "theme_title": "AI 应用",
-   "bucket": "m3",
-   "category": "skip",
-   "total": 0.383,
-   "stars": 100958,
-   "created_at": "2026-09-24",
-   "language": "JavaScript",
-   "runnable": {
-    "windows": false,
-    "gpu_required": false,
-    "vram_gb": null,
-    "install": "unknown"
-   },
-   "concepts": [],
-   "assignment": "",
-   "hype": [
-    "6.9 万星与 2026-09 创建时间不匹配，增长异常",
-    "README 通篇营销话术，强调免费不限量",
-    "依赖第三方免费网关，可用性无保障",
-    "EAC 渠道要求登录并 star 仓库才放行"
-   ],
+   "hype": [],
    "picked": false
   },
   {
@@ -3504,7 +3713,7 @@ window.RADAR = {
    "bucket": "m1",
    "category": "skip",
    "total": 0.382,
-   "stars": 3845,
+   "stars": 3929,
    "created_at": "2026-12-08",
    "language": "",
    "runnable": {
@@ -3583,6 +3792,30 @@ window.RADAR = {
    "picked": false
   },
   {
+   "repo": "whstudio123/ChipCell",
+   "url": "https://github.com/whstudio123/ChipCell",
+   "what": "用单颗 ESP32-S31 在屏蔽室内实现 LTE 基站，让手机通过 4G 加载本地网页。",
+   "why": "单芯片跑通 LTE 协议栈的演示很罕见，但需要射频屏蔽环境，普通笔记本无法复现。",
+   "theme": "learn",
+   "theme_title": "学习教程",
+   "bucket": "w1",
+   "category": "skip",
+   "total": 0.379,
+   "stars": 1200,
+   "created_at": "2026-12-21",
+   "language": "C",
+   "runnable": {
+    "windows": false,
+    "gpu_required": false,
+    "vram_gb": null,
+    "install": "source"
+   },
+   "concepts": [],
+   "assignment": "",
+   "hype": [],
+   "picked": false
+  },
+  {
    "repo": "openai/mcpfs",
    "url": "https://github.com/openai/mcpfs",
    "what": "把 MCP 服务器挂载成只读文件系统，用 ls/cat 浏览资源，把工具当命令行程序调用。",
@@ -3592,7 +3825,7 @@ window.RADAR = {
    "bucket": "m1",
    "category": "skip",
    "total": 0.379,
-   "stars": 4195,
+   "stars": 4253,
    "created_at": "2026-12-01",
    "language": "Rust",
    "runnable": {
@@ -3642,7 +3875,7 @@ window.RADAR = {
    "bucket": "m3",
    "category": "skip",
    "total": 0.379,
-   "stars": 18033,
+   "stars": 18210,
    "created_at": "2026-10-13",
    "language": "Objective-C",
    "runnable": {
@@ -3657,56 +3890,6 @@ window.RADAR = {
    "picked": false
   },
   {
-   "repo": "whstudio123/ChipCell",
-   "url": "https://github.com/whstudio123/ChipCell",
-   "what": "用单颗 ESP32-S31 在屏蔽室内实现 LTE 基站，让手机通过 4G 加载本地网页。",
-   "why": "单芯片跑通 LTE 协议栈的演示很罕见，但需要射频屏蔽环境，普通笔记本无法复现。",
-   "theme": "learn",
-   "theme_title": "学习教程",
-   "bucket": "d3",
-   "category": "skip",
-   "total": 0.373,
-   "stars": 953,
-   "created_at": "2026-12-21",
-   "language": "C",
-   "runnable": {
-    "windows": false,
-    "gpu_required": false,
-    "vram_gb": null,
-    "install": "source"
-   },
-   "concepts": [],
-   "assignment": "",
-   "hype": [],
-   "picked": false
-  },
-  {
-   "repo": "anthropics/rattle",
-   "url": "https://github.com/anthropics/rattle",
-   "what": "Anthropic 的 Rust 风格依赖类型语言，带形式化验证编译器与 x86 模型，研究预览版。",
-   "why": "LLM 写代码时代的形式化验证探索，但仓库刚建、未维护，且与本地模型无关。",
-   "theme": "learn",
-   "theme_title": "学习教程",
-   "bucket": "w1",
-   "category": "skip",
-   "total": 0.372,
-   "stars": 31601,
-   "created_at": "2026-12-17",
-   "language": "Rust",
-   "runnable": {
-    "windows": false,
-    "gpu_required": false,
-    "vram_gb": null,
-    "install": "source"
-   },
-   "concepts": [],
-   "assignment": "",
-   "hype": [
-    "创建与更新同日、2.1万星但无描述无 topics，疑似刷星或预发布造势"
-   ],
-   "picked": false
-  },
-  {
    "repo": "wespreadjam/openaeo",
    "url": "https://github.com/wespreadjam/openaeo",
    "what": "开源 AEO 审计技能：让编码 agent 用免费工具检查产品在 ChatGPT 等 AI 回答中的推荐与引用情况，输出排名修复清单。",
@@ -3716,7 +3899,7 @@ window.RADAR = {
    "bucket": "m1",
    "category": "skip",
    "total": 0.372,
-   "stars": 1871,
+   "stars": 1926,
    "created_at": "2026-11-29",
    "language": "Python",
    "runnable": {
@@ -3734,13 +3917,39 @@ window.RADAR = {
    "picked": false
   },
   {
+   "repo": "anthropics/rattle",
+   "url": "https://github.com/anthropics/rattle",
+   "what": "Anthropic 的 Rust 风格依赖类型语言，带形式化验证编译器与 x86 模型，研究预览版。",
+   "why": "LLM 写代码时代的形式化验证探索，但仓库刚建、未维护，且与本地模型无关。",
+   "theme": "learn",
+   "theme_title": "学习教程",
+   "bucket": "m1",
+   "category": "skip",
+   "total": 0.372,
+   "stars": 33278,
+   "created_at": "2026-12-17",
+   "language": "Rust",
+   "runnable": {
+    "windows": false,
+    "gpu_required": false,
+    "vram_gb": null,
+    "install": "source"
+   },
+   "concepts": [],
+   "assignment": "",
+   "hype": [
+    "创建与更新同日、2.1万星但无描述无 topics，疑似刷星或预发布造势"
+   ],
+   "picked": false
+  },
+  {
    "repo": "fxceless/victory-fork",
    "url": "https://github.com/fxceless/victory-fork",
    "what": "Xbox Series 游戏在 Windows 上运行的兼容层分支，用 Rust 重写加载器、D3D12 后端与着色器重编译，需自备游戏文件。",
    "why": "刚更新到可玩状态，但 8G 显存笔记本跑不动，且每半小时显卡掉线，暂时只能围观。",
    "theme": "play",
    "theme_title": "游戏与玩物",
-   "bucket": "m1",
+   "bucket": "m3",
    "category": "skip",
    "total": 0.369,
    "stars": 3393,
@@ -3755,33 +3964,6 @@ window.RADAR = {
    "concepts": [],
    "assignment": "",
    "hype": [],
-   "picked": false
-  },
-  {
-   "repo": "Marvisak/VIctory",
-   "url": "https://github.com/Marvisak/VIctory",
-   "what": "用 Rust 写的 GTA VI PC 兼容层，在 Windows 上直接运行主机版游戏代码，目前世界场景约 1 帧每秒。",
-   "why": "刚创建两天就有一万两千多星，但项目还完全不能玩，属于话题性大于实用性的实验。",
-   "theme": "play",
-   "theme_title": "游戏与玩物",
-   "bucket": "m1",
-   "category": "skip",
-   "total": 0.366,
-   "stars": 14652,
-   "created_at": "2026-11-23",
-   "language": "Rust",
-   "runnable": {
-    "windows": true,
-    "gpu_required": true,
-    "vram_gb": 12,
-    "install": "source"
-   },
-   "concepts": [],
-   "assignment": "",
-   "hype": [
-    "创建两天即获一万两千多星，与项目实际可用度严重不符",
-    "README 自述约 1 帧每秒、尚不可玩，却已高热度传播"
-   ],
    "picked": false
   },
   {
@@ -3811,13 +3993,92 @@ window.RADAR = {
    "picked": false
   },
   {
+   "repo": "Marvisak/VIctory",
+   "url": "https://github.com/Marvisak/VIctory",
+   "what": "用 Rust 写的 GTA VI PC 兼容层，在 Windows 上直接运行主机版游戏代码，目前世界场景约 1 帧每秒。",
+   "why": "刚创建两天就有一万两千多星，但项目还完全不能玩，属于话题性大于实用性的实验。",
+   "theme": "play",
+   "theme_title": "游戏与玩物",
+   "bucket": "m3",
+   "category": "skip",
+   "total": 0.366,
+   "stars": 14652,
+   "created_at": "2026-11-23",
+   "language": "Rust",
+   "runnable": {
+    "windows": true,
+    "gpu_required": true,
+    "vram_gb": 12,
+    "install": "source"
+   },
+   "concepts": [],
+   "assignment": "",
+   "hype": [
+    "创建两天即获一万两千多星，与项目实际可用度严重不符",
+    "README 自述约 1 帧每秒、尚不可玩，却已高热度传播"
+   ],
+   "picked": false
+  },
+  {
+   "repo": "imetn/homelab-os",
+   "url": "https://github.com/imetn/homelab-os",
+   "what": "跑在 OpenWrt 软路由上的 Go 控制台，看设备流量、限速、代理、测速和容器，带网页界面。",
+   "why": "最近更新，692 星，主打家用网关可视化管控，但只适配作者自己的 x86 软路由。",
+   "theme": "infra",
+   "theme_title": "基础设施",
+   "bucket": "d3",
+   "category": "skip",
+   "total": 0.365,
+   "stars": 692,
+   "created_at": "2026-12-23",
+   "language": "Go",
+   "runnable": {
+    "windows": false,
+    "gpu_required": false,
+    "vram_gb": null,
+    "install": "source"
+   },
+   "concepts": [],
+   "assignment": "",
+   "hype": [],
+   "picked": false
+  },
+  {
+   "repo": "51bodila/101-percent-of-astra-6.3",
+   "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
+   "what": "给 Codex 装 16 个 Agent Skills 和一段 AGENTS.md 规则的一键 PowerShell 脚本，主打 GPT-6.3 Astra 配置。",
+   "why": "仓库创建于 2026-12-17，次日即更新，一天内涨到 1283 星，热度异常，需要警惕。",
+   "theme": "tool",
+   "theme_title": "开发工具",
+   "bucket": "m1",
+   "category": "skip",
+   "total": 0.363,
+   "stars": 1585,
+   "created_at": "2026-12-17",
+   "language": "PowerShell",
+   "runnable": {
+    "windows": true,
+    "gpu_required": false,
+    "vram_gb": null,
+    "install": "installer"
+   },
+   "concepts": [],
+   "assignment": "",
+   "hype": [
+    "仓库创建次日即达 1283 星，增长异常",
+    "标题与描述使用“unlock 101%”“OpenAI 工程师推荐”等营销话术",
+    "依赖不存在的 GPT-6.3 Astra 模型名，疑似蹭热点或刷星"
+   ],
+   "picked": false
+  },
+  {
    "repo": "ProjectLeonida/mandy",
    "url": "https://github.com/ProjectLeonida/mandy",
    "what": "用 Python 重实现 Xbox 系统层并转译着色器，让玩家用自有 GTA VI 副本在 Windows 上原生运行的开源兼容层。",
    "why": "项目刚接续原作者的开发，目前开放世界可玩但只有 12-14 帧，需要 16G 显存显卡，8G 显存笔记本跑不动。",
    "theme": "play",
    "theme_title": "游戏与玩物",
-   "bucket": "m1",
+   "bucket": "m3",
    "category": "skip",
    "total": 0.363,
    "stars": 5037,
@@ -3833,34 +4094,6 @@ window.RADAR = {
    "assignment": "",
    "hype": [
     "创建到更新仅 6 天即 3297 star，与项目实际可玩性（12 帧、需 16G 显存）不匹配，疑似刷星"
-   ],
-   "picked": false
-  },
-  {
-   "repo": "51bodila/101-percent-of-astra-6.3",
-   "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
-   "what": "给 Codex 装 16 个 Agent Skills 和一段 AGENTS.md 规则的一键 PowerShell 脚本，主打 GPT-6.3 Astra 配置。",
-   "why": "仓库创建于 2026-12-17，次日即更新，一天内涨到 1283 星，热度异常，需要警惕。",
-   "theme": "tool",
-   "theme_title": "开发工具",
-   "bucket": "w1",
-   "category": "skip",
-   "total": 0.362,
-   "stars": 1542,
-   "created_at": "2026-12-17",
-   "language": "PowerShell",
-   "runnable": {
-    "windows": true,
-    "gpu_required": false,
-    "vram_gb": null,
-    "install": "installer"
-   },
-   "concepts": [],
-   "assignment": "",
-   "hype": [
-    "仓库创建次日即达 1283 星，增长异常",
-    "标题与描述使用“unlock 101%”“OpenAI 工程师推荐”等营销话术",
-    "依赖不存在的 GPT-6.3 Astra 模型名，疑似蹭热点或刷星"
    ],
    "picked": false
   },
@@ -3898,7 +4131,7 @@ window.RADAR = {
    "bucket": "m3",
    "category": "skip",
    "total": 0.36,
-   "stars": 70550,
+   "stars": 77830,
    "created_at": "2026-10-25",
    "language": "Dart",
    "runnable": {
@@ -4004,7 +4237,7 @@ window.RADAR = {
    "bucket": "m3",
    "category": "skip",
    "total": 0.354,
-   "stars": 24637,
+   "stars": 24807,
    "created_at": "2026-10-18",
    "language": "C",
    "runnable": {
@@ -4020,6 +4253,30 @@ window.RADAR = {
     "创建到最近更新仅 11 天即获 1.8 万 star，增速异常",
     "标题用“半速”“翻倍”等强营销措辞"
    ],
+   "picked": false
+  },
+  {
+   "repo": "SirilLM/siri-llm",
+   "url": "https://github.com/SirilLM/siri-llm",
+   "what": "通过 Surge/Loon/Stash 等代理工具重写 iOS 千问 App 的请求，把 Siri 问答和画图接到自选大模型。",
+   "why": "近期热度高，但它是 iOS 代理脚本，和 Windows 本地 Ollama 场景基本无关。",
+   "theme": "ai_app",
+   "theme_title": "AI 应用",
+   "bucket": "m1",
+   "category": "skip",
+   "total": 0.352,
+   "stars": 2804,
+   "created_at": "2026-12-16",
+   "language": "JavaScript",
+   "runnable": {
+    "windows": false,
+    "gpu_required": false,
+    "vram_gb": null,
+    "install": "unknown"
+   },
+   "concepts": [],
+   "assignment": "",
+   "hype": [],
    "picked": false
   },
   {
@@ -4051,27 +4308,31 @@ window.RADAR = {
    "picked": false
   },
   {
-   "repo": "SirilLM/siri-llm",
-   "url": "https://github.com/SirilLM/siri-llm",
-   "what": "通过 Surge/Loon/Stash 等代理工具重写 iOS 千问 App 的请求，把 Siri 问答和画图接到自选大模型。",
-   "why": "近期热度高，但它是 iOS 代理脚本，和 Windows 本地 Ollama 场景基本无关。",
-   "theme": "ai_app",
-   "theme_title": "AI 应用",
-   "bucket": "w1",
+   "repo": "anomalyco/blood",
+   "url": "https://github.com/anomalyco/blood",
+   "what": "一个号称零 unsafe、带类型化效应和值语义的系统编程语言，编译器尚未开源，先放出五个用该语言写的 CLI 工具。",
+   "why": "编译器下周才开源，现在只有预编译 CLI 可试；仓库创建仅一天就 1677 星，热度可疑。",
+   "theme": "tool",
+   "theme_title": "开发工具",
+   "bucket": "m1",
    "category": "skip",
-   "total": 0.35,
-   "stars": 2634,
-   "created_at": "2026-12-16",
-   "language": "JavaScript",
+   "total": 0.351,
+   "stars": 11824,
+   "created_at": "2026-12-12",
+   "language": "C",
    "runnable": {
     "windows": false,
     "gpu_required": false,
     "vram_gb": null,
-    "install": "unknown"
+    "install": "installer"
    },
    "concepts": [],
    "assignment": "",
-   "hype": [],
+   "hype": [
+    "仓库创建次日即 1677 星，编译器源码尚未发布",
+    "README 通篇性能倍数宣传与 Star/Watch 引导",
+    "核心卖点零 unsafe 无法验证，仅凭自述"
+   ],
    "picked": false
   },
   {
@@ -4113,7 +4374,7 @@ window.RADAR = {
    "bucket": "m3",
    "category": "skip",
    "total": 0.35,
-   "stars": 11109,
+   "stars": 11367,
    "created_at": "2026-11-11",
    "language": "Kotlin",
    "runnable": {
@@ -4208,34 +4469,6 @@ window.RADAR = {
    "picked": false
   },
   {
-   "repo": "Covex-Code/covex-neuron",
-   "url": "https://github.com/Covex-Code/covex-neuron",
-   "what": "基于 vLLM 的 AWS Trainium 推理引擎，含自研 NKI MoE 与注意力内核，可在单机服务 1.1T 参数 MoE 模型。",
-   "why": "大模型推理优化是当下热点，但它绑定 Trainium 专用硬件，普通笔记本完全无法复现。",
-   "theme": "runtime",
-   "theme_title": "模型与运行时",
-   "bucket": "m1",
-   "category": "skip",
-   "total": 0.342,
-   "stars": 3447,
-   "created_at": "2026-12-05",
-   "language": "Python",
-   "runnable": {
-    "windows": false,
-    "gpu_required": true,
-    "vram_gb": null,
-    "install": "source"
-   },
-   "concepts": [
-    "异步",
-    "类",
-    "装饰器"
-   ],
-   "assignment": "",
-   "hype": [],
-   "picked": false
-  },
-  {
    "repo": "gylive/google-ultra",
    "url": "https://github.com/gylive/google-ultra",
    "what": "借 Google One 进程调用 BillingClient，自动查询并开通 AI Pro 5TB 免费试用订阅的脚本",
@@ -4268,6 +4501,66 @@ window.RADAR = {
    "picked": false
   },
   {
+   "repo": "Covex-Code/covex-neuron",
+   "url": "https://github.com/Covex-Code/covex-neuron",
+   "what": "基于 vLLM 的 AWS Trainium 推理引擎，含自研 NKI MoE 与注意力内核，可在单机服务 1.1T 参数 MoE 模型。",
+   "why": "大模型推理优化是当下热点，但它绑定 Trainium 专用硬件，普通笔记本完全无法复现。",
+   "theme": "runtime",
+   "theme_title": "模型与运行时",
+   "bucket": "m1",
+   "category": "skip",
+   "total": 0.341,
+   "stars": 3439,
+   "created_at": "2026-12-05",
+   "language": "Python",
+   "runnable": {
+    "windows": false,
+    "gpu_required": true,
+    "vram_gb": null,
+    "install": "source"
+   },
+   "concepts": [
+    "异步",
+    "类",
+    "装饰器"
+   ],
+   "assignment": "",
+   "hype": [],
+   "picked": false
+  },
+  {
+   "repo": "Symbolia-Assurance/hybrid-cls-v2",
+   "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
+   "what": "面向长上下文的 O(1) 常量显存 KV-Cache 与快权重 prefill 方案，含 PyTorch 实现和可选 Rust 加速。",
+   "why": "长上下文推理显存占用是本地部署的主要瓶颈，但该方案依赖 48GB 级显卡，8G 显存笔记本无法运行。",
+   "theme": "runtime",
+   "theme_title": "模型与运行时",
+   "bucket": "d3",
+   "category": "skip",
+   "total": 0.34,
+   "stars": 929,
+   "created_at": "2026-12-25",
+   "language": "Python",
+   "runnable": {
+    "windows": false,
+    "gpu_required": true,
+    "vram_gb": 48,
+    "install": "source"
+   },
+   "concepts": [
+    "KV-Cache",
+    "LoRA",
+    "PyTorch 张量",
+    "量化"
+   ],
+   "assignment": "阅读 paper/PAPER.md 中关于 KV-Cache 显存占用的计算方式，并估算在 8G 显存下能支持的最大上下文长度。",
+   "hype": [
+    "创建与更新仅隔一天却已 929 star，增长异常",
+    "README 通篇堆砌精确到小数点后两位的营销式指标与大量缩写术语"
+   ],
+   "picked": false
+  },
+  {
    "repo": "seeARMS/keystone",
    "url": "https://github.com/seeARMS/keystone",
    "what": "为 UniFi Protect 提供虚拟 AI Key/AI Port，用本地模型实现自然语言搜索、事件描述、人脸与车牌识别。",
@@ -4276,8 +4569,8 @@ window.RADAR = {
    "theme_title": "AI 应用",
    "bucket": "m1",
    "category": "skip",
-   "total": 0.339,
-   "stars": 1648,
+   "total": 0.34,
+   "stars": 1733,
    "created_at": "2026-12-01",
    "language": "Python",
    "runnable": {
@@ -4292,13 +4585,39 @@ window.RADAR = {
    "picked": false
   },
   {
+   "repo": "EchoStretch/kstuff-ng",
+   "url": "https://github.com/EchoStretch/kstuff-ng",
+   "what": "C 语言编写的 kstuff-ng 项目，无 README 说明，从名称看疑似与 KStuff 相关的工具或运行时组件。",
+   "why": "创建两天即近千星但零文档，信息不足，暂无法判断是否值得投入时间。",
+   "theme": "tool",
+   "theme_title": "开发工具",
+   "bucket": "m1",
+   "category": "skip",
+   "total": 0.338,
+   "stars": 1786,
+   "created_at": "2026-11-30",
+   "language": "C",
+   "runnable": {
+    "windows": false,
+    "gpu_required": false,
+    "vram_gb": null,
+    "install": "unknown"
+   },
+   "concepts": [],
+   "assignment": "",
+   "hype": [
+    "创建两天即获 949 star，无 README、无 topics，信息与热度严重不匹配"
+   ],
+   "picked": false
+  },
+  {
    "repo": "Belobug/VIctory-Belobug-AMD",
    "url": "https://github.com/Belobug/VIctory-Belobug-AMD",
    "what": "Xbox Series 游戏在 Windows 上原生运行的兼容层分支，专攻 AMD RDNA3 显卡的帧率优化。",
    "why": "仅单机测试、需自备游戏文件、8G 显存远不够，且项目刚创建一天，尚不成熟。",
    "theme": "play",
    "theme_title": "游戏与玩物",
-   "bucket": "m1",
+   "bucket": "m3",
    "category": "skip",
    "total": 0.338,
    "stars": 3279,
@@ -4327,7 +4646,7 @@ window.RADAR = {
    "bucket": "m3",
    "category": "skip",
    "total": 0.338,
-   "stars": 9255,
+   "stars": 9248,
    "created_at": "2026-11-21",
    "language": "JavaScript",
    "runnable": {
@@ -4341,32 +4660,6 @@ window.RADAR = {
    "hype": [
     "创建到更新仅 5 天即 4366 star，增速异常",
     "无 topics，内容为蹭 GTA VI 热点的静态页面"
-   ],
-   "picked": false
-  },
-  {
-   "repo": "EchoStretch/kstuff-ng",
-   "url": "https://github.com/EchoStretch/kstuff-ng",
-   "what": "C 语言编写的 kstuff-ng 项目，无 README 说明，从名称看疑似与 KStuff 相关的工具或运行时组件。",
-   "why": "创建两天即近千星但零文档，信息不足，暂无法判断是否值得投入时间。",
-   "theme": "tool",
-   "theme_title": "开发工具",
-   "bucket": "m1",
-   "category": "skip",
-   "total": 0.336,
-   "stars": 1640,
-   "created_at": "2026-11-30",
-   "language": "C",
-   "runnable": {
-    "windows": false,
-    "gpu_required": false,
-    "vram_gb": null,
-    "install": "unknown"
-   },
-   "concepts": [],
-   "assignment": "",
-   "hype": [
-    "创建两天即获 949 star，无 README、无 topics，信息与热度严重不匹配"
    ],
    "picked": false
   },
@@ -4406,8 +4699,8 @@ window.RADAR = {
    "theme_title": "开发工具",
    "bucket": "w1",
    "category": "skip",
-   "total": 0.329,
-   "stars": 22172,
+   "total": 0.332,
+   "stars": 24748,
    "created_at": "2026-12-19",
    "language": "",
    "runnable": {
@@ -4433,8 +4726,8 @@ window.RADAR = {
    "theme_title": "学习教程",
    "bucket": "m1",
    "category": "skip",
-   "total": 0.326,
-   "stars": 2516,
+   "total": 0.327,
+   "stars": 2568,
    "created_at": "2026-12-11",
    "language": "Objective-C",
    "runnable": {
@@ -4560,6 +4853,36 @@ window.RADAR = {
    "picked": false
   },
   {
+   "repo": "khanhduytran0/3uFPSync",
+   "url": "https://github.com/khanhduytran0/3uFPSync",
+   "what": "用 Python 脚本复用 3uTools 的 FairPlay 凭证，给已下架 iOS 应用做永久签名并安装到设备。",
+   "why": "项目刚创建就获得 2000+ star，但依赖 macOS 上的 3uTools 和 iOS 真机，与本地 AI 无关。",
+   "theme": "tool",
+   "theme_title": "开发工具",
+   "bucket": "w1",
+   "category": "skip",
+   "total": 0.323,
+   "stars": 2183,
+   "created_at": "2026-12-19",
+   "language": "Python",
+   "runnable": {
+    "windows": false,
+    "gpu_required": false,
+    "vram_gb": null,
+    "install": "pip"
+   },
+   "concepts": [
+    "子进程调用",
+    "二进制数据解析",
+    "命令行参数"
+   ],
+   "assignment": "",
+   "hype": [
+    "创建当天即 2183 star，疑似刷星"
+   ],
+   "picked": false
+  },
+  {
    "repo": "rivet-dev/open-orange",
    "url": "https://github.com/rivet-dev/open-orange",
    "what": "把现有 Cloudflare Workers 和 Durable Objects 原样跑在 AWS、GCP、Azure 或自建服务器上的开源运行时，",
@@ -4582,34 +4905,6 @@ window.RADAR = {
    "assignment": "",
    "hype": [
     "创建次日即更新，441 star 与一天内发布节奏偏快，README 通篇成本对比营销话术"
-   ],
-   "picked": false
-  },
-  {
-   "repo": "anomalyco/blood",
-   "url": "https://github.com/anomalyco/blood",
-   "what": "一个号称零 unsafe、带类型化效应和值语义的系统编程语言，编译器尚未开源，先放出五个用该语言写的 CLI 工具。",
-   "why": "编译器下周才开源，现在只有预编译 CLI 可试；仓库创建仅一天就 1677 星，热度可疑。",
-   "theme": "tool",
-   "theme_title": "开发工具",
-   "bucket": "m1",
-   "category": "skip",
-   "total": 0.321,
-   "stars": 4201,
-   "created_at": "2026-12-12",
-   "language": "C",
-   "runnable": {
-    "windows": false,
-    "gpu_required": false,
-    "vram_gb": null,
-    "install": "installer"
-   },
-   "concepts": [],
-   "assignment": "",
-   "hype": [
-    "仓库创建次日即 1677 星，编译器源码尚未发布",
-    "README 通篇性能倍数宣传与 Star/Watch 引导",
-    "核心卖点零 unsafe 无法验证，仅凭自述"
    ],
    "picked": false
   },
@@ -4644,7 +4939,7 @@ window.RADAR = {
    "why": "需要 Xbox 游戏转储文件和 NVIDIA 闭源 DLL，普通用户无法合法获取，8G 显存笔记本也跑不动。",
    "theme": "play",
    "theme_title": "游戏与玩物",
-   "bucket": "m1",
+   "bucket": "m3",
    "category": "skip",
    "total": 0.32,
    "stars": 11184,
@@ -4674,8 +4969,8 @@ window.RADAR = {
    "theme_title": "基础设施",
    "bucket": "m1",
    "category": "skip",
-   "total": 0.317,
-   "stars": 10017,
+   "total": 0.318,
+   "stars": 10401,
    "created_at": "2026-11-27",
    "language": "Rust",
    "runnable": {
@@ -4689,6 +4984,33 @@ window.RADAR = {
    "hype": [
     "创建仅 8 天即 6686 star，增速异常",
     "无 topics、无描述，README 通篇营销式功能清单"
+   ],
+   "picked": false
+  },
+  {
+   "repo": "tiann/iDroid",
+   "url": "https://github.com/tiann/iDroid",
+   "what": "在安卓手机上以普通 App 形式原生运行未修改的 iOS 系统，用自研 ikernel 替代 XNU 内核，无需 root 或刷机。",
+   "why": "近期开源并放出演示视频，展示安卓上跑 iOS 桌面与 App，话题性强但仍是早期半成品。",
+   "theme": "play",
+   "theme_title": "游戏与玩物",
+   "bucket": "m1",
+   "category": "skip",
+   "total": 0.318,
+   "stars": 21125,
+   "created_at": "2026-12-09",
+   "language": "C++",
+   "runnable": {
+    "windows": false,
+    "gpu_required": false,
+    "vram_gb": null,
+    "install": "unknown"
+   },
+   "concepts": [],
+   "assignment": "",
+   "hype": [
+    "创建两天即获 6500+ star，增长异常",
+    "README 通篇营销式口号与演示视频引流"
    ],
    "picked": false
   },
@@ -4722,33 +5044,6 @@ window.RADAR = {
    "picked": false
   },
   {
-   "repo": "tiann/iDroid",
-   "url": "https://github.com/tiann/iDroid",
-   "what": "在安卓手机上以普通 App 形式原生运行未修改的 iOS 系统，用自研 ikernel 替代 XNU 内核，无需 root 或刷机。",
-   "why": "近期开源并放出演示视频，展示安卓上跑 iOS 桌面与 App，话题性强但仍是早期半成品。",
-   "theme": "play",
-   "theme_title": "游戏与玩物",
-   "bucket": "m1",
-   "category": "skip",
-   "total": 0.315,
-   "stars": 19071,
-   "created_at": "2026-12-09",
-   "language": "C++",
-   "runnable": {
-    "windows": false,
-    "gpu_required": false,
-    "vram_gb": null,
-    "install": "unknown"
-   },
-   "concepts": [],
-   "assignment": "",
-   "hype": [
-    "创建两天即获 6500+ star，增长异常",
-    "README 通篇营销式口号与演示视频引流"
-   ],
-   "picked": false
-  },
-  {
    "repo": "anshpay/simbox",
    "url": "https://github.com/anshpay/simbox",
    "what": "在 Linux 上直接跑 Apple 各平台模拟器与 macOS KVM 的 Python 编排 CLI，无需 Mac 和 Xcode。",
@@ -4758,7 +5053,7 @@ window.RADAR = {
    "bucket": "m1",
    "category": "skip",
    "total": 0.314,
-   "stars": 3753,
+   "stars": 3787,
    "created_at": "2026-12-08",
    "language": "Python",
    "runnable": {
@@ -4801,6 +5096,33 @@ window.RADAR = {
     "创建三天即 15855 星，与项目早期状态不符",
     "游戏尚不能启动却已高热度",
     "README 大量重复的着色器统计与验证链接，疑似堆砌可信度"
+   ],
+   "picked": false
+  },
+  {
+   "repo": "huami1314/GestaltX",
+   "url": "https://github.com/huami1314/GestaltX",
+   "what": "iOS 27 的 MobileGestalt 编辑器，可改区域码、开 Apple Intelligence 等系统能力开关，并支持备份与字段编辑。",
+   "why": "近期热度高，但它是 iOS 越狱或侧载工具，与 Windows 笔记本和 Ollama 完全无关。",
+   "theme": "tool",
+   "theme_title": "开发工具",
+   "bucket": "m3",
+   "category": "skip",
+   "total": 0.313,
+   "stars": 11388,
+   "created_at": "2026-11-09",
+   "language": "Swift",
+   "runnable": {
+    "windows": false,
+    "gpu_required": false,
+    "vram_gb": null,
+    "install": "source"
+   },
+   "concepts": [],
+   "assignment": "",
+   "hype": [
+    "创建到最近更新仅 8 天即近万星，增速异常",
+    "无 topics 但 star 极高，fork 比例偏低"
    ],
    "picked": false
   },
@@ -4856,18 +5178,18 @@ window.RADAR = {
    "picked": false
   },
   {
-   "repo": "huami1314/GestaltX",
-   "url": "https://github.com/huami1314/GestaltX",
-   "what": "iOS 27 的 MobileGestalt 编辑器，可改区域码、开 Apple Intelligence 等系统能力开关，并支持备份与字段编辑。",
-   "why": "近期热度高，但它是 iOS 越狱或侧载工具，与 Windows 笔记本和 Ollama 完全无关。",
-   "theme": "tool",
-   "theme_title": "开发工具",
-   "bucket": "m3",
+   "repo": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+   "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+   "what": "把原生 macOS 27.3 移植到 OPPO Pad Mini 平板，含触控交互、双系统引导与镜像构建脚本。",
+   "why": "硬件移植类项目热度高，但需要特定安卓平板和刷机，普通 Windows 笔记本无法体验。",
+   "theme": "play",
+   "theme_title": "游戏与玩物",
+   "bucket": "m1",
    "category": "skip",
    "total": 0.311,
-   "stars": 10569,
-   "created_at": "2026-11-09",
-   "language": "Swift",
+   "stars": 3813,
+   "created_at": "2026-12-16",
+   "language": "C++",
    "runnable": {
     "windows": false,
     "gpu_required": false,
@@ -4877,8 +5199,8 @@ window.RADAR = {
    "concepts": [],
    "assignment": "",
    "hype": [
-    "创建到最近更新仅 8 天即近万星，增速异常",
-    "无 topics 但 star 极高，fork 比例偏低"
+    "README 通篇营销话术（“Apple 十年不肯造的终极形态”），强调实机无损直出",
+    "创建 7 天即 3336 star，增长异常快"
    ],
    "picked": false
   },
@@ -4904,33 +5226,6 @@ window.RADAR = {
    "concepts": [],
    "assignment": "",
    "hype": [],
-   "picked": false
-  },
-  {
-   "repo": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-   "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-   "what": "把原生 macOS 27.3 移植到 OPPO Pad Mini 平板，含触控交互、双系统引导与镜像构建脚本。",
-   "why": "硬件移植类项目热度高，但需要特定安卓平板和刷机，普通 Windows 笔记本无法体验。",
-   "theme": "play",
-   "theme_title": "游戏与玩物",
-   "bucket": "w1",
-   "category": "skip",
-   "total": 0.308,
-   "stars": 3336,
-   "created_at": "2026-12-16",
-   "language": "C++",
-   "runnable": {
-    "windows": false,
-    "gpu_required": false,
-    "vram_gb": null,
-    "install": "source"
-   },
-   "concepts": [],
-   "assignment": "",
-   "hype": [
-    "README 通篇营销话术（“Apple 十年不肯造的终极形态”），强调实机无损直出",
-    "创建 7 天即 3336 star，增长异常快"
-   ],
    "picked": false
   },
   {
@@ -4967,7 +5262,7 @@ window.RADAR = {
    "why": "刚接手的续作仓库，两天内涨到两千多星，但项目仍处早期，且需要自备正版游戏文件。",
    "theme": "play",
    "theme_title": "游戏与玩物",
-   "bucket": "m1",
+   "bucket": "m3",
    "category": "skip",
    "total": 0.299,
    "stars": 2547,
@@ -5080,8 +5375,8 @@ window.RADAR = {
    "theme_title": "开发工具",
    "bucket": "m1",
    "category": "skip",
-   "total": 0.288,
-   "stars": 1804,
+   "total": 0.29,
+   "stars": 1948,
    "created_at": "2026-12-12",
    "language": "Swift",
    "runnable": {
@@ -5129,7 +5424,7 @@ window.RADAR = {
    "bucket": "m1",
    "category": "skip",
    "total": 0.284,
-   "stars": 3418,
+   "stars": 3479,
    "created_at": "2026-12-05",
    "language": "C++",
    "runnable": {
@@ -5179,10 +5474,10 @@ window.RADAR = {
    "why": "仓库创建当天即更新、README 被移除，861 星但无任何可运行内容，更像一次性话题项目。",
    "theme": "infra",
    "theme_title": "基础设施",
-   "bucket": "d3",
+   "bucket": "w1",
    "category": "skip",
-   "total": 0.263,
-   "stars": 861,
+   "total": 0.264,
+   "stars": 888,
    "created_at": "2026-12-20",
    "language": "",
    "runnable": {
@@ -5233,10 +5528,10 @@ window.RADAR = {
    "why": "2735 星但创建仅 3 天、无 topics、需 MFi 凭据，热度与可验证性存疑，且与 Windows 用户无关。",
    "theme": "tool",
    "theme_title": "开发工具",
-   "bucket": "m1",
+   "bucket": "m3",
    "category": "skip",
    "total": 0.246,
-   "stars": 5715,
+   "stars": 5771,
    "created_at": "2026-11-25",
    "language": "Swift",
    "runnable": {
@@ -5289,10 +5584,10 @@ window.RADAR = {
    "why": "仓库创建与更新同日、README 空白、topics 堆满成人引流词，疑似刷星导流，不建议投入时间。",
    "theme": "ai_app",
    "theme_title": "AI 应用",
-   "bucket": "w1",
+   "bucket": "m1",
    "category": "skip",
-   "total": 0.241,
-   "stars": 2236,
+   "total": 0.238,
+   "stars": 1932,
    "created_at": "2026-12-17",
    "language": "Python",
    "runnable": {
@@ -5396,6 +5691,34 @@ window.RADAR = {
    "picked": false
   },
   {
+   "repo": "cvhris144/uncensored-ai-photo-video-generators",
+   "url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators",
+   "what": "一个成人向AI图像与视频生成器的推广页仓库，README只有一张图和导流链接，没有实际代码。",
+   "why": "创建与更新同日、2594星却无代码，是典型的导流刷星仓库，不值得花时间。",
+   "theme": "ai_app",
+   "theme_title": "AI 应用",
+   "bucket": "d3",
+   "category": "skip",
+   "total": 0.19,
+   "stars": 2594,
+   "created_at": "2026-12-24",
+   "language": "",
+   "runnable": {
+    "windows": false,
+    "gpu_required": false,
+    "vram_gb": null,
+    "install": "unknown"
+   },
+   "concepts": [],
+   "assignment": "",
+   "hype": [
+    "README仅为图片和推广链接，无任何代码或文档",
+    "创建与最近更新为同一天却已有2594星，疑似刷星",
+    "topics堆砌成人向关键词用于SEO导流"
+   ],
+   "picked": false
+  },
+  {
    "repo": "0marContreras/gta6recomp",
    "url": "https://github.com/0marContreras/gta6recomp",
    "what": "声称是《GTA VI》PC 版的运行时着色器重编译与性能优化框架，实际是伪造的安装包。",
@@ -5460,7 +5783,7 @@ window.RADAR = {
    "why": "创建与更新同日、1442星却零代码，典型刷星引流，不值得花一小时折腾。",
    "theme": "ai_app",
    "theme_title": "AI 应用",
-   "bucket": "w1",
+   "bucket": "m1",
    "category": "skip",
    "total": 0.183,
    "stars": 1447,
